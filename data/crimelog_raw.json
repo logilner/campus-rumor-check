@@ -1,7 +1,26 @@
 {
   "_note": "Best-effort output of scripts/scrape_crimelog.py from the UNL Daily Crime & Fire Log (scsapps.unl.edu). These are unreviewed. Promote notable ones into incidents.json by hand.",
-  "scrapedAt": "2026-11-30T08:28:07+00:00",
+  "scrapedAt": "2026-12-01T02:10:43+00:00",
   "rows": [
+    {
+      "case": "26003621",
+      "dates": [
+        "11/30/2026",
+        "11/29/2026"
+      ],
+      "disposition": "open",
+      "raw": "26003621 Incident Code: TELEPHONE - OTHER Reported Date: 11/30/2026 11:24 Disposition: Open Occurred Date: 11/29/2026 08:28 Location: 501 N 14th St (UNL SUPPORT FACILITY (office, service)) Glossary"
+    },
+    {
+      "case": "26003618",
+      "dates": [
+        "11/30/2026",
+        "11/30/2026",
+        "11/30/2026"
+      ],
+      "disposition": "closed",
+      "raw": "26003618 Incident Code: DEATH - SUICIDE Reported Date: 11/30/2026 05:10 Disposition: Closed - Non-Criminal Case Occurred Date: 11/30/2026 04:55 — 11/30/2026 04:56 Location: 1801 R St (SIDEWALK) Case Number:"
+    },
     {
       "case": "26003610",
       "dates": [
@@ -72,6 +91,15 @@
       "raw": "26003592 Incident Code: ACCIDENTS - P.D. H&R NOT REPORTABLE Reported Date: 11/24/2026 16:45 Disposition: Open Occurred Date: 11/21/2026 00:00 — 11/23/2026 16:45 Location: 1801 R St (GOV'T PARKING GARAGE (UNL)) Case Number:"
     },
     {
+      "case": "26003589",
+      "dates": [
+        "11/17/2026",
+        "11/16/2026"
+      ],
+      "disposition": "closed",
+      "raw": "26003589 Incident Code: TELEPHONE - THREATENING CALLS Reported Date: 11/17/2026 09:48 Disposition: Closed - Non-Criminal Case Occurred Date: 11/16/2026 00:00 Location: 800 Stadium Dr (UNL SUPPORT FACILITY (office, service)) Case Number:"
+    },
+    {
       "case": "26003585",
       "dates": [
         "11/23/2026",
@@ -105,8 +133,8 @@
         "11/23/2026",
         "11/23/2026"
       ],
-      "disposition": "open",
-      "raw": "26003580 Incident Code: ACCIDENTS - P.D. H&R NOT REPORTABLE Reported Date: 11/23/2026 14:20 Disposition: Open Occurred Date: 11/23/2026 09:57 Location: 1100 T St (STREET) Case Number:"
+      "disposition": "closed",
+      "raw": "26003580 Incident Code: ACCIDENTS - P.D. H&R NOT REPORTABLE Reported Date: 11/23/2026 14:20 Disposition: Closed - Inactive Occurred Date: 11/23/2026 09:57 Location: 1100 T St (STREET) Case Number:"
     },
     {
       "case": "26003539",
@@ -368,7 +396,7 @@
         "11/10/2026"
       ],
       "disposition": "open",
-      "raw": "26003422 Incident Code: LARCENY - OTHER OR FROM OPEN AREA Reported Date: 11/10/2026 18:06 Disposition: Open Occurred Date: 11/10/2026 07:54 — 11/10/2026 15:00 Location: 730 N 14th St (UNL ACADEMIC BUILDING) Glossary"
+      "raw": "26003422 Incident Code: LARCENY - OTHER OR FROM OPEN AREA Reported Date: 11/10/2026 18:06 Disposition: Closed - Inactive Occurred Date: 11/10/2026 07:54 — 11/10/2026 15:00 Location: 730 N 14th St (UNL ACADEMIC BUILDING) Glossary"
     },
     {
       "case": "26003419",

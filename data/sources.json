@@ -1,20 +1,330 @@
 {
   "_note": "Cache of recent items from verified sources, written by scripts/fetch_sources.py. 'type' is 'official' or 'news'. The rumor check matches claims against these items. Seeded with a few known items so matching works before the first fetch.",
-  "fetchedAt": "2026-12-10T03:09:19+00:00",
+  "fetchedAt": "2026-12-10T22:49:04+00:00",
   "activeIncidentPage": {
     "url": "https://emergency.unl.edu/",
-    "checkedAt": "2026-12-10T03:09:19+00:00",
+    "checkedAt": "2026-12-10T22:49:04+00:00",
     "text": "oln Apply University of Nebraska–Lincoln Give University of Nebraska–Lincoln Nebraska Emergency Information Home Campus Incident Updates Campus Incident Updates will be posted here. There are no current incidents. Report an Emergency Call or text 911 immediately. This is the official information website for the University of Nebraska-Lincoln in the event of an emergency on our campuses. When a UNL Alert is issued the university may refer members of the campus, the public, and media to this website for the most up-to-date information and guidance during an ongoing active emergency event. When t"
   },
   "items": [
     {
-      "id": "gn-42c25f6742ae",
+      "id": "gn-6ed2b01f329b",
+      "type": "official",
+      "source": "Nebraska Today",
+      "domain": "news.unl.edu",
+      "date": "2026-12-10",
+      "title": "Lu named National Academy of Inventors fellow",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94ZzRjbEliRkliR2V4WkxMZHZTaGlTSFY3NGZZSTl0VzQxZUpBQ2VhajhSZGxaTkRfcVIzLVljSEpLbjdtZUJ0b3JPbV9NMjIxY2FmRUNEOEl0TDBaalpZUUlQTklEMFg2TVZKN1BNMnVSNERpS0Zjd2NvbUF1NTQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-f67ab6eb8e01",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Police investigate suspicious death of 23-year-old Lincoln woman",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGpBZU1TcTU1QW9tamxob25lbnJDYnBsQ1h0emh3VXhGaG5kX1dpa1otMnFNdlJJbDM0NEFSSXNmNXhlbUVkSUtsYzBQNTZUVHhaNzFsbDhhZFM5UWdNYXJVVUVKcFc5bUR3QTFoSFpSbkNOMXY4cmtGNjZXVFlMTUpid0RQNFI2N3RTdHBpajBRMUFobkEzb1pYc2JQUdIBsgFBVV95cUxOSGhwZUdaa1NIelNBY05yMDNWWGhHQkdRaHZaNFI4OHk3SDh1Rzc3YWEtcHRlVjF1VVpyN01IWFVqZHltUkxYMEZ5NVo0LS03LUdQeXI3S2RycmRHMDZSZmZNdXI0T0ZmSktUNFhJWEdBOXNmTFdPMzdmSjFMMGZacVRyNW5GeTdabkx5X2Z3OUEwNTl2ZXEtVTZRNHBqRXlJWU12WWE4S3JyZHpmUTZUX0ZB?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-27308cac8158",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Lincoln unveils new pedestrian safety improvements for busy streets",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUx6R0xYXy1BUGZUU3ZaOUdFa283anJtMGlFMW5MUWpEZGszazFtQUtIYnFJRURsYjMyb2tmR29NdTdGaENPX2s0aGJwUVZadnZKVXg5N0NQcG9XcmxBNXVlSTh4NlI5Vng4OUIyTEZObHVfbXJYWWh4YXoxU0gwYkxHM3M4ZkUxRnhBTThIMnhHVS10VDVwNTIxVVlhZkY1OXhjanNjb0xWVjjSAb8BQVVfeXFMT3l5NUVZYnJNc2ttcFdBNFY3T1hmZ1RMTTJtY0FacVB6S3lhUmxjTGJPTjB2bGF0T01fOWw2MUhvQmZYTlhNUFJEV1VCU0xCaVhHclk3VGVOMGNuMFJzMERMbmNJa1ktUlBCc19fNThhSjk0b2I5T2R4Z2xNSFlGcm1NeVlZcmFIeDBWWVo3b3BvUDBiaE1fNF9uQ1p0NXhTUExtMXh3OGplSW8xaFlPQWZJdmV2QjdZTnM0Rll3QjA?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-df0ccfcfd1f4",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Retiring Nebraska regent Tim Clare reflects on his tenure",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0RlRzNRc1kzUmtoTTR5OFZ6eC01NjlvaFpzb295UXE3UklUbnNWM1hCR1B5YlF1d0hHUGU0bkxsZWNwWUFXN05tMFo1OWxvZm16MThLV3ZLZXh3TDYxdW5tTW50cDQwVnlJOFFPOGtJNjRVSWpZc3VkMXVQRkFxaEVhR2pwTlQ2R3Y5N0xsUy1kcnRv0gGoAUFVX3lxTFA0VFBuVEZ4amFQYXFXSHFRUWZzb1dmdmItQWhtLXM1UGpmZ3VuMzc0UUF0U29oejBtUjQ3YkxSTkJIR3MweDdBZUtXRHZwZE81NGF1QjV5UnlpSVczVDNINnA4RXlEcHo3ZkhLdDRuMS1DRFVTQXpUUVJaV1dZUUNzdU9JLTJUZkNfTGZMM0NOSGw1NTczMnowbjExWXVFeWJYSzhQdGtmSQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-dec7ac079b24",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "City of Lincoln highlights pedestrian safety improvement project",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVo2RTZpVzNIT24zQ3F4WU9jQkpOeGU1QmJVUHl6eWRwX1Q2UnVBY0pOWG1DcTdUeXhlVnlvTnhEZ0FXOHNQc1VGSWx5Undza3N6MGd5Q0tnX2RfSHZXcXY5UjIwVUd5NjR1dFF4UTV5bU9OZXNFMUlacGpTMVRyc1ZpelI5eE5rR1RiYUJ1SU9HbVNGX3FvYzg2QXF6OEdnSzE3ZURR?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-915e206b1c71",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Nebraska Broadcasters Association Foundation awards over $24,000 to six UNL students",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYy1FOUMtRkNBYUVjNVY5eDBMLVpIU1Nybk9qM2kyb3NkQU9WUFJ6N1djaVFhaFBEVkVoWDRZUHlDa0RtWS1Ybi10ZlhDdEROYnNBeHdWdWkxQjFoWWxURUhIMkNtRkRjRHByWjg1NHh4VkV2N2FELWgyVjF0Q2xJQkpBRWFSN0xDVkY1NFZXQzVsaGJqNklUU3VRLUZkS3YyRE0tODgyV1BvbVhPUTNQWGJLWTVfUdIBygFBVV95cUxOcUh3emtQRmZPM2lPVDNGN1J6U0R5MXk1QUhEWUhZRzBlcE9DdzVEYWh5bVZzTkxOWU1mTWFBTkdaRlpwTGo2TWlUZW5RaE94SHpGdVE3RUlweGJrQXB3T1I3ZkNZbTdJS1o4cl9UUURiRnBFSjZ0eEhuM2RSR1lKbmdURGdTbmhqTzNPOUNlUkN3WlBjRmZHbHdHTmtKMVlWT0VPR2psTE9qRFlrWnZZWXFxQXZrZXk0RFhTRXBWZl9DdmYtUUpKQkdB?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-d4cf1e6e4a3e",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "WATCH: Night Beat with Leighton Leatherman Dec. 9, 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFVXREt4MU93dzBFQ2hPZlMwVlcyYnF4cjdVelh6S09GRGVvWHpkc21hcmhISVBlbjZFUkhseG1iSWJYeXR1UjRWTnJIVnRpVHVPclFONEdTal9TZlNkNGZ0YzF2TTFXS05BdmtfdTFaSjNZUkRRZWRSOWNwdmoyaHZUdkVZazJxM2ZkaWZEd1J1M1pTOUluUjdR?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-ba2e7b7820e2",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "First Alert Weather at 4:45 a.m. 12/10",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sUGJoR0ZxSVZvTnpyRzVjWnlRTTdWZ0lFbUdlQU1EU05uY05nNkRvR25jVEtwVG9iaEwtdVozbVEwbUwzZDlfVjlMSXdSLWdYVjVuNUd4dmdfRmcxUktZUnRIcnltOVA4WlVZbThDbnpDemlEY244UFF6ZmNkQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-a18ca42db8e3",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0tNSlB1Z1FiS1c1WmktdlRvbjdzeEZBZm4xSGlKcmFGdTZZeld0NWNENXpSSDd2OXFCSURYZXh5UUFFcW54QkhGNGR2MmRNTmROUHFnZVVzTmRlYTcwZWtlRXAxSTdmaEc3TWtfXy1ZRXdIVGRmOEJmVXhFTlNPa0xwZ1Jpa0NBTXh1MjUzb0xtdENFcjVYMkJNLWZYVTRGU2NLalE2N3FPWHE0TmJkU3hLNTRjV1lyNEJ2VtIB0AFBVV95cUxOQXdINWlkenJURFA1TmY0WExudGZMUFoyUnBPZXRxMjIyX0J3TXRiMzV3Z0N2V3JvTnVHNkRwMk1rbl9Zc1YzOS1VYU1kQTRTTUMzLThEMUNMdVhDbzBkZVZRU1lQU2JqMWF5Qm4zM3RhMjJra0FmbzlQSTZTY211UG13RTNEUFRVQ01OdXhudllqNDFrZm9SSXBvY0dxSlVteDU1OUZJUG51RFlMSHBRbnhQbEdadjRQVTJIbkZ5X3lsUU0yRkpwWEYtaEtRbXdu?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-176432d97279",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Lincoln unveils new pedestrian safety improvements for busy streets",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHBzSVZPSkJ6Z2pEbTFKSE9OZHczRnBnSWlLTDNxT2pLdEVFTTJhdmxwSG12cDBXWFc3d2NGaHpvUmN2X05RMTU5ZkNXRFNKbU5ndVBQR0paRk9qeXptcXExNmFqMnZPb1JRb2ZlbWUtMzdfcVlfTHdBTXJDdEdjZzFGazV1djN3bFY0Yi16N0tvMXl0MXdVZVlHaUV4cU5Ld3VTenhYR3k?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-c9bb0d725f22",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Police seek driver who left scene of Lincoln crash that injured 2",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDlIY2I2YnBCUTlKaUJfa3g3Rzd4aHBUanRaUEViSndDU01vYWRGczZQSlRUdTFCSi16SEt4WHlGS1ZLVzJoSWdSeFBOam5wYV9wejcyMlU4LWpJNHFkajdMSnVEVm1nTzJVOFp2bUx6aEUtN3dhQUtqZm4wY1ZCa1J6anpmU2RXQ3dWeU5kUWhrRWNjSG9GZVpzRExBcGPSAbMBQVVfeXFMTVo5RVJpbWJUXzFMTC01azZuREVVaVd5Q25PNXZQdkswVGw4VjdBTW0tMnNKbXMzalA3MTVDSXM1UmJKSFZuUHFTQVVPMHQ4V0lzYzNKSk5RcUo0X1RBcU9UaUUxSlVENDV4MkNrTTNxOGlHMUM3cVdzS2dSMHRhTkNfbHhwTFYxSzBMN1ZpbE1FeTh0YTQ2Q0JJRHhjamJkd1JyQU1LLTgzd0lnTVAzTXF6a0U?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-7c2095db28d6",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Las Vegas police help get Thanksgiving meal for woman",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdsZGZnSTRKVU44c3JkUmNkLU1kTDdXTV9VdXpzN3FSNEFyU2FIR2c2S1l3NzNtMWNPSlRCNzJSdlQtSGNLR2o0czdiRlhCV29MZWJhWGlFUTF3TllQbHpaUm1oX3A3azhrbXo5UG9zRWU4aWdjLUtObWtiZ1dLNjBKc2luc28zM2lmZTI0bFNrZWREYXc?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-cb3d211dc048",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "Friends and family remember 2 girls killed in shooting outside Ohio school",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnBmdFRtU1BhNjRwdGJab1BYYXVWY1FXUzk3TmZjTFF3eEpMMEpMM3FOVGY0Mm83VnN4cTg3a2tMYWNWbG1fX2NibU95WXc1TVBUMnZpa3AtWUE4dGZwc05LT0prNnFMdk5qZkZMZ28wWmZMTWJZS2FDVWF3Ync3MWNrUFpVTVhreWZhS3I2QUVsQUd1bVdidmZ3Zmk1ckpGZXNlS0lURkFXVXAzVGc?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-838470139ff7",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-10",
+      "title": "SVEC’s Operation Round Up raises $25k for area organizations",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXozNEJfVUY5clJWbHZTUlprX2FLSjJXU202NExtQzRZTW1FbkdDNVdxbzJPSVhxU2kyS1czUjd5V0s1TjNDaldEZjBiMGg4U1FGa0tTaVJDWk9JMTQtdGZOb2xNTTNUQkhUNXpmV2xLNEVxb1owRW9VUzFDZGZBdU43WmJpSUhycGdnV3AxaHp2YUJCeFVzdE9UZUQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-260518d1f25b",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Lincoln police investigating 2nd suspicious death this week",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRENaTF9WX3hoemRFLWdQdWZXOGphZVNOSmk3UFlDd3pIV2dnLVlnQmdXcW1CZjQyZEMydVh1N3Nxd2FRbDdXNUlIc1c0cXMxQXlxQVVKbld1Z2RLbzZZeGVHQ2EzVFVxeF9DNE9NbUk3ZzZIVVN2ZnU5ZjZJaXkwa1NrenYxdDNDSk9vMjVHWUtwX2xMUVljSEhTdHFLZw?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-2cd9cd5ba93b",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Photos and video: Memorial Stadium looks completely different. See the latest progress",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzlQSDl0Q1ZWemcyNGN0SXBvb2xSLXlwNUFFOEViM0R4WUMxdUwxNW1nUmJEUlhDWlZySGZOeHNQLW10OUdkQVdPVDZvekUtOC1scnJuOXlKd3BpS3EteEZvdkdNN2Joc0pXQ01lY19vaUxSeGczWTRlOHpfZWZra0Zrd3JRZjN2YzRaQ2E4bTJOVEhROUo1a0xzU2NnUmRFcEE?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-35df43ad34d5",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Total Wine in Lincoln to stay open til midnight ahead of fed THC ban",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmNwOEY1bjJZN3JWa2lEd0lKY1dEdkVjR1FLY2JTZVlFTXU1YmpPcWtHSGt0emtpc3RxeHlxanlPeEtRelVhTTZ3UkpFNnU3b2lYX0NwN1c0Q2JiWlBJWUhfWllVLUZjX3dxZjdvekQ4Y254ZlZteExqTE8td2JzUDdramtBYlJMZ2ZBcW9MaFVTNUhKUC1VbUl5M1k1VUNDbDNXYWtvTFc5ZXFyNWhpYklBUQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-5510fab012f1",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Lancaster County Attorney-elect picks former deputy to return as chief",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1RDT2w0X1NFbnFlaGtWdEtFRjRlLWVHLXc5blZkc3gtZ0I4VUN3WWRXNVZmeEJsNmJ4RDNzV3ZyM3c2X3B5MnozWFlnSlhQeU12S2NfUFNWN1NQaWlGMzctbVhGT0lCcl8yY1JBbWxNNFJmMkpuX3F1Q3F0cU9GOGk2RWhSckVieXYybUVscGhwOTZPREpRRkNUSExUN1pCbWplbWNQNXdUX2FGbFNSaDR3WVg?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-e4b5c018f8bf",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "'So special' — Huskers' Reilly delivers holiday joy to Boys & Girls Club",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3prUmtaeGhsdTdKUkRVWjFtdWl3Vnh3UE5wN3o2clhielp3NFpjdG9DNlc4QnBqNDh3Qm84cXZ6emIwVE9JR29lR2JoUGRzUjBVNVpSYWR4djhXcEU0TlJEQjNZZGxkMlhBanFZOVRqa3FlT3ltMXd2N2M2TFAwdXcxcUdXUUtRVjRoYWxnYVoxdFl1TkRlbUVfX3AwTWtS?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-5c350a7ec4b7",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "New Lincoln-area road maps could expand access to federal funding",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWS1PdG50b1JzRDg2OHN5MUFKUlM3Vko3YkZJakdrSjdndkpLLVQwOXpGSzIzSDFRc09kQUU5QXBCTWZFdmpIcXlMSUVNTUZMcHBPckREdzl4X3FwTDFtZUlLd1N4MFg3ZS1UTE1saUdna2lFUk5HWHd6VkJ3RUhHMjVNU0tidjRWVlkzeEZ1SzdCalMwZll6YS1GUE1TcmlzWkM1V2laaw?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-96b771129595",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Destroyed Fremont plant was a 'powder keg waiting to explode'",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlg4NjlCTlA0b1JSTVNCempsSTNBUk5qZ294TVg2MkZlekl5cmNYVEpIZW9vdXVpU3FxcGZ3eDFFN3R6eEpDaV81VDVMUDM5dWxnM0FVSlNiN1Q4ZWVfanZqSWUydXBaV25RWHZOODdpdk4zZm5uWVUzVWRpVkp4V3JoMVd5OXVSTXBGNlp5cWIwWWlvTmttRFJPbGd1VlBsNGtHZQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-d686b6dc152a",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Photos: 2026 Omaha Police Officer's Association's Shop with a Cop",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnZfZThuYVBmWElLdGg0X3dzMHFBLWtRZzVFZnRiaXR2dW5rcDlpM1JIVjF6X1JUeF82Y092ZnB2NGxadmJVelNaaFlCUkU0aVZnSElXUWlubVoydHJnU3JCM3BxeEo2dnFWQnhUbjAtdExhWlJ6RWtqbzZCNktsckF6dVF6bHNZSDJWbUgwY2RPOFd0OHVNYkt0c0ZpM05mdzdVdi1aV3I?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-f407467562cd",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Lincoln improves pedestrian safety at high-injury intersection",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDlidzZmdXFCdWNnYl9OQXJ1Z25ucWl3dmpHSmpmMVpDT0VBeTA4bnhzX3F1dVFxYkxfUXlNWkJHeHd1M3lwTncxWGpqUDdtRGpIMzgzMlUtTXNOdkd1UjZVV2tEZC1DN2VLSlVkSmQ4S3EyYVJaNFdqWUM2ODE3OEhsZk5xM2ZSYlF6bA?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-a35b2af1f3aa",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-10",
+      "title": "Lu named National Academy of Inventors fellow",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNlZ3S3JDcUVoYVdZd3IxWUl0N0w3cjJZMGtKREhCdmwzNzdwNnpkRUJ1Tk9OcWFHMGE3ZU83bFktUlpvcmxDXy1uRW8zZC1VVDFTODBTQk1DUzBzZHVUeElRZnVKX3c4WWFWRTZET05PUVJHVHJNWDJ2b0xSUU9rQ2p6TGhYYUZvUXpMUzFidkZXQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-7cfa9d77672d",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-09",
-      "title": "Court documents detail allegations against arrested Las Vegas police officer",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHVEdWZJMEUwQVNJRl9iZkxoUWJSWWdLZWNYS2xOSFAxVlpBU2t2blNyNFZCVlFKNk5IcjM3RzdhYVlMSkk2QlVHWjRMN1VUWFJBNThrR1l1RXRRaDJPWTdOZWJXS1Y0MGpMbWdHVWV2aTA0YWxoREJwX0ktcXMxTjlBaGZibjdkd0IyZXgyNUZhOGhPcy0yb2pQdEprejVfcTFUQmNJQjdDYnRXQ2lGbzdnQld2YlNNVmc?oc=5",
+      "title": "Nebraska football player arrested after pursuit in Louisiana over the weekend",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2UwdzlJR0ZmdDB1T1hQMkxsM0JKalU0MnhVREFBLXVON2k4b2VyTDRGQ1lfQ3VMR2RQSTVYOWVWZmJ0NnBWMlMzUWE2dFRVbElPYjF5ZDkwNnpKWXZTWVltNzkxbmowbDg3ODd2SExiQWVYWFloS3FSaTRja1RIRVlnQjZxN0Zqa2hSZ01HbDRyUy03b1Fn?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-01a463ac087d",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Lincoln Crime Stoppers seeks tips on bus driver assault, smoke shop burglary",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGtPOGRJSFhxZTRFczlqU2U3eHVyRlJTMGpabkJHNFAyYlM4dWloMERQS2ZNYnZwbEJ4QnhLWEVEb3BMUWNVSG9MMGthSVVwbHNodGtHa2FMemZKczAwVU1FU244ZmJzbEs0WmJ2NVZHS3d2Y0hfMS1IOVlJX3FxdkRxMDJoQ3FaeXd4UGs3c2FFdFR6VlEwNmd0WExSMzMyU2RyVnhFSnNhR0s20gHAAUFVX3lxTFBTYTB6VXlxS2gwc3FhWkxqTXhyc0ZRbTVFY2JkZnpIYUdYbDVhZGVrRXNnQ0hvMGtKeWZlT3p4anV0Z2EwUDNYeER3eWxkRE1KeGdGeTFtdHhwc2NWOUllQldfWENFM2RkYnhNZDJlWVRjLWJwTFJUWTVwWE12SFBubXI4Y2xoOU9kbmJLMkhkUV9ZSWJ2UUlpeE5TcUlhVURtZ01wLVlldHFyeEtEdGNXS2NWSUlRbk1pNmRFR0p2Qg?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-5aebd0572507",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "From family tradition to community celebration: Phillip’s Lincoln Lights returns",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa05zRTJJVkF3RENjcGotR0tCVDl5a1BlZVpibGN6cTB5UktVZ2ZsT0I1VTYyZDVjcjVaR1JfS1RqS1M2U2VhOG04UWoxZnB5Qzg2T1hQem93S1YzWjkzWnlxSXhjWC0wbXVNZmU3Mzc5TjlBbm5ycVVlUlJkQm5DampsSjJxQ3dYVlpGb0RLZ3N2MjN2TjlzNGNnZDFJRVJMcVk3dE54UXhZQdIBvgFBVV95cUxOV0JSYTEwcWpzXzE4NXlOVXBGbnpESkZoSThpNnNJbmpILU1rY2J1aTNURGx0d2RQQldLMmJaYV9NWVM2TUpvLTVnQi0zOHRpa3BsTjNpSFU1T1U4cFF6Z05nTmZYNVZXVkZaSGNNZVQ5OGc5QmU2c1dUaTlNZkdpbldLWEdmWDBDdTZ2MjdXRmdKV2ZRTHY2Si16SjF3LURUZlBsNUR0cV9XZnNCbXVocjUzQk9qUVJ5bVVoNlln?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-2eefef66540c",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Another gold coin worth thousands dropped into Lincoln Salvation Army kettle",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2Zpei1JLTJ1d0wxc0JWWnN1ekRyWHZRcG1jTjVRZk81OF9ZMUg2MVFrYXZEbU5sdGd0Ym1wX3pFYVlvTFhtYjBsdC1ndHZPRkxQRFE3Z0NkS1JSdGg1RXE3NUFySzRFcDQ1SzhzZGZHcl9xSnBNb2V4a1NPc3NQVHlEUk10cnpld3ZFczhfWWE1OG5iS0ZIUXQyVHhUREFqNy10aVZGMlpSZ0MwdkFNbl9n0gHGAUFVX3lxTE5Hc1hjWEZUTF9oNkdFa1FkT1JScmZtdWoyOHJLT3dBUTBTZjdXc0M3X0NIVlNwNmdtWlh5eWMtaDlNbVhUZXpwS09PUHdWT0JWMENKTVFoU2V1Qk5mTnlLLW8tVjN1cXdrR25RZk5DWmNMOG1pTm1pT1I5aFlRN2diMEJWT3RVV0JuQ2hxRTlreW9wQW9rczVPemFwdWJ5LW1DNl9SNTUzZzNDUk1KT0ROeE1tdU9ldVhkZ0UxY3VqaHJkMTBaQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-75f2cc2678bd",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Nebraska Farm Bureau Federation backs bipartisan farm bill draft, says Congress needs to act this year",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUnRWRVJtelJZNkgxUG91SHc0MFZaSjhUenB2QkN4OGpYdXM5enFUeHBVY1I5SmJnX25zVlBrODBJTzVfUUY0bDN4RTRONEFGdFFldlp1M1dIalZTZWlsZ2x2TDNhZjZNbjBfLVhFSnFvT210a0RyZTVkUkhHbXU2QWdkMW5YdUlYLXpUVmV1RGNhYmN1NGNMMURhRkZ0MXlfcXJTV21rMjNjcmJpM3lJeG5IN0tOWFhHYWhMUm54enNwd2duM1hIemx2NkFUbnc?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-d60b2f43df25",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Shreveport mayor talks to KSLA about health insurance premiums, police bonuses, & more",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObl9BU1hsRU5RSzA3TkIwSGE3eGk5d0h0MDc2V0ROcTFveWY2Yk84VldaX1dveFBaMnhpU2RLdlZnRXgyMWtrSi12TVkycFhlLWlVUktnYVZvQWJqVHJDYVBpUGU5b3Rub2MyOTQ4cjM1NDQtZVNLZllGQV9feVRYMzRpdVlYTWFSZnFNTWdrcC16SG5fRjhWRFhIQ1ZKeGtDRmw3d0xreUpCNTFUWkYyRVJ1YkY0OTU0WUhTVlNB?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-50daaf0c7d13",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "LIVE at 9:30AM: Lincoln police to release more details in homicide investigation",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1NPRkoyQVlMSzFfY0Fqd0VST2lnWHdTVDBEVkxoQkNDR1BiaWppeHRzZHV5Mm5DTUV4OGtPN3pMSGllZUstNm5hZ1NxMXMyS2E5LW9YeWQ3ODhWTWpOcVg5OUlzYlJ1dFJfbEEyTmJuay12dkhlRVcyZk1sLXY2Rk9aX05TaUlUYVh0czFIUkpzd3hiTDU5ODZza0lhMGhWNEVqT09GdDBRaWpwc3J2UDFzeDBKQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-5fc6ebbcfb60",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Valdosta Airman charged with murder after toddler dies from opioid overdose, police say",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUjFnVUdmRmlWYjBucjhiVFlhc0g1Xy1uelFEVjJqenUweTExbDBDOWliZVVTeVdwNzgtZTVnWGwxc3F2NjF6c0doSHhXV0JtRVNROHhKVjdJdHpYX3EtdEVQZ0pGRTZTd2ppVUFJOHRfT0pXM3BhbVJVS1JURXhEczNCdEk1Yi1iWXk2ci10U0dwWkFTR2V4SkpiTzZPRlh4TEdHWW9rQ1Y4R0VCUHlrWlROdHlTY3JVWUVBTTlHaVk?oc=5",
       "summary": ""
     },
     {
@@ -28,13 +338,33 @@
       "summary": ""
     },
     {
-      "id": "gn-e7a1cce52980",
+      "id": "gn-99a013610e77",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-09",
-      "title": "FOX10 Investigates: Fourth person arrested in Saraland prostitution investigation, police say",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWW9EYUxnRlR0SjJIUTBVeTQzbU9URS02cEVIeWlRbEh5Um5hM2h3VFNuYUxRa0xnamVvbU9MNnl0bGF5R3NqLVdJalhUc2t1Ym83VEI4bVpqQ0FsWVZyaUY1OWw5MjhIUGZxX2dwekRSRkhFcTBSVHo1T3QwbVN6M2xuZlhxbzREbzRSaUtDNUtZWXNRaW9xVEx1NUdzd2wtQ0hhYzRMTUx6RFB4TkNaTng1SWJNNmdjSDdoWW5LOV9HcGJPTE5mRzJB?oc=5",
+      "title": "Preliminary autopsy finds Lincoln woman died by asphyxiation, police say",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQalRuOXNoTnlSclNucWRKSXVlRVFSdnBteHM3UVhIWHZOVmd0SEJZT2VYQUlMUjY1akJNX0dPNDBfWEVJWmtZNUdxVjVXYTJfSDRDNVZjdmllbHhVS3M5YVpla0dFek9FcjhvWDFXYl8xQW5Dd183SjRzdGFMYU5fV1ljemJWZzQ5S3pXUzgtUDhhSjVqU1J6SmlyaU44Mm00ZFR4dUllUG83aEk?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-89fb49188b6f",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Man arrested after high-speed chase through multiple Nebraska counties",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzE3b2htTWZQaGF3dE5jWTFXaGJyZjVYUGdqdldDVlFNNjExcC03ZFJrU3lLR3VrUlJYakcwS1dSV1hkX0Vnd2lEWUphRVpmaFBBWFVxbVNWS0cyN3ZOR0dLNVhid05TT25pdjYyaWxYU1dGMTYzZG9QUThNTHJZbE9rX0lUZ2RTeWJTU2d4R3BEWFE0TWo5aVhONldPdUhYeWRGRFVHWDNkQdIBvgFBVV95cUxOM2Nud2dRYzB4ZFFBbXVJc2hRb2FyOWQzM2Y2Qi0zTllQNDRwaHhNYndIamw5dnhzRW9pNWdUb1lTMVpldS1QdzBpS2dnNDdPbndIQXJxalJ6UUVoMnl4VzVONzZWRXJhRDV4b0NFaGI2bVZJMFFXQ1hXdUVnaWlybVJUYklaRlp4MW03ZERHbUR6Q3dCMWdaX0FhSjhPVzZIUDQ1ZGUzX1dTZFZ4R2Vld19wS2liZTJVMElOc1Jn?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-f6bfdd96ba86",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-09",
+      "title": "Lincoln officer’s bond set in Washington County child sexual assault case",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0JYaHNYbXU4LXpBSUNQY3ZYamN4M0x2RzJjTFFIbzQySkpPVjUyaVRwZV9PTDZ1X3Q4SmNZQzQwTTk5b2tQTGJqY0d1YkxweER6OFppb1F6c050S1RlNURqTXJzQmk0VEJldTRnZ05aa1F6Z3AwQXB3QkxLMkVxN2JMVUhwX0Z6MGJFeWJabjlCNVNsRjU5bkNaeGw0aHVIX2pRelhlYlPSAbwBQVVfeXFMTWc2VTNpdFFPWUtDc0U0N09fN2RORE5LSWhzZnNfU1pYM25oaXRoY1Zwd1JybWhZdUppQ01pZDczZ2NIYVViREdzcE1MQW80ZkJQQmlaSE9TT2VGOTBGMXd2TWJTNTFKb1dVOVlha2I3eXZKSDVpLXAzVkt4SzJ1eDNHMnVuc2NWejZJWThJeHhFaVFMVk52dzdMRTRySzhrMlRkTVZhT21NRGh4SDVBelVQZ3ppc09TSlY2N2s?oc=5",
       "summary": ""
     },
     {
@@ -58,6 +388,26 @@
       "summary": ""
     },
     {
+      "id": "gn-5c34e360a2a5",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-09",
+      "title": "Lincoln man had run-in with police just days before mother was found dead",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWVqR29WWjk3SGhCQ19UWm5VZzdLOUh2VzBmSlpOem5wRlZPbVVlM21kaWhRTWo3Wl8tRVJzNVdRT0tSVWxmRUkzcUg4MXdrSHByWVZyaFpoVTFydElEcGl0VFI4ZDZMYUhtdUdSVjNpQ0VzbGgtdXM0b0dzLXoteklISndNUjNNOEthcDg1SjdpaTZRVWh3aWxLM2pmdw?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-9a0df219872b",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-09",
+      "title": "Nebraska lineman Dylan Berymon arrested, faces driving-related charges in Louisiana",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNm5nczdrOEExYlVaTWIyTXpQWjJwbmV4ZUtBNWVRbEsyc1p4TDRDekVIVXBqTThNdFVGNGFyUkZFVzE3MTFjaHpyWHFvZDQwUkZ0eTVMVkdjZU5wOHBjWnpxSGpJblBRSUlPZHVnaTktRjV6Q0syeGs0LVVKQW1IdmdKOEFBeE5BdUxBU3hyempQWHFpd0hHMWtRTndzdw?oc=5",
+      "summary": ""
+    },
+    {
       "id": "gn-21bed6171a7a",
       "type": "news",
       "source": "JournalStar.com",
@@ -68,13 +418,63 @@
       "summary": ""
     },
     {
-      "id": "gn-8a43e7cb4847",
+      "id": "gn-818066c545fb",
       "type": "news",
       "source": "JournalStar.com",
       "domain": "journalstar.com",
       "date": "2026-12-09",
-      "title": "Page A5",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMHZvZzJFSUs3b1BJYXBIQm5NRkxMSzEtZVJLVkpBLVA2YTctUVdBVHExYm1VTlNYTElZeHg3UldaWDdobHpGS3VYQ3ZYS1pTWkZqS3M2MlJCZ0c0a2d1dVpGYlBBeGlzeGJVanVWVjNvNkp4cTd6VHI5TWtQV3FTN1NFTVYyZw?oc=5",
+      "title": "Run and ride for the prairie: Lincoln plans new summer race",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanFIY2ZFUzI4Y2lCY0ctM2V2cmJYbTE1RWJMUDFFX0VTNVZFazR4WGhDRWo2VjJTLUNkZ2w3QWk0dl9QSXFOZWNQVW02eDdwcGk3bkh6dU4zbDR4LUJrRTEwT3QtZXBtTF9SV3gzbEo0Wi1JdDdkZnZwSl83eXZacUk1NXZ4SFFWZFp4b1RQSkJNVjk5dU90ZXp2NUVkRDBlUWZTTEVqUQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-57b35a8d9017",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-09",
+      "title": "Bail set at $10 million for Lincoln officer accused of child sex abuse",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMm1OTFFGR1VRWXZIUl9qYkJqTWtoWUY3ZXhxa1pGUTN3a3E0UHhDNzhMQlA1QzJ5YTJnQm41TFhZQTR3T1F5YmV0Qlc1RW9sSVgtcEpKR2wtM0pWVHNFcXlpX3NDTVZJSmtHZGlRODlYYUdMQm9MTG5NaVE2UTEtVlcxZnlqUWt1VXEzV29mUXhUT3JBR1hwQTlJZExiMTBsTUtSRA?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-925121796d76",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-09",
+      "title": "Ex-Saint Francis Ministries CEO gets federal prison time for defrauding charity",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0RiR1BWV043SVQ5ejFHRGRHSUpta1hScVhkYlZnbnB6SlAzYmZra1hFYXdBVjZITWdqc0luNjFmbEx5UDE1eF8tWXdrWk9lYkRnWVNKQ3J1T3lubnNzdk5mSWJYcDdEaFlPYTlWVUZJNThHQlBtallCZ2ZGX1Q2WjZkUzJxOXVyaVFnWVJFbXpoU3pvSm9VMUtPNnhLUQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-8f48a49e8bd9",
+      "type": "news",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
+      "date": "2026-12-09",
+      "title": "Page P7",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3RSVFhBMk9rbGJmZnNMUFN1V3Bsc0pnV0VTaWI5Y1NwbUNFRGp5OHp4bVpQOUpZeFlQQ29telJ4RUxXY3RiMVJfOHpsRVpHRWhvQXU5ajlOSEo0bklKZzh3QU9TdUZMbUZtN0lMWDNXT1I2cTBjcnp2aUlrd240MDNfaktPcHFfWDhrc3BVVDI?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-04389a84f031",
+      "type": "official",
+      "source": "Nebraska Today",
+      "domain": "news.unl.edu",
+      "date": "2026-12-08",
+      "title": "Are you ready for winter and weather-related news?",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUZqLS1OZmZHQVU4Q0JwcklfZkwyTVRFTW4zSGsxTEZDSHRORXp1NTU4R0I4b2FJUmsyZ0UzczdzazI2OUFoVDlERC1xc0xrQmQ4QklRaTF2MnMtazZFcVUzbFlLaEFaY2JYdjRrTVNHNkkwUEVFZ2xlTldjRV9RUnhGdTEwMDg?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-073f08b6d877",
+      "type": "official",
+      "source": "Nebraska Today",
+      "domain": "news.unl.edu",
+      "date": "2026-12-08",
+      "title": "Huskers document rare 19th-century German half-timber house",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWhMeVo0VjU3UjdiUmdYSVR3N3ZNNmVoUUN0NngzWVczcGtSNkc5bUl2MkU2Q3gxZ1ZoVE9fbGRKVmFCaTlucy1CVlVpYUkzNW1HTTVCZmFVOUlFOTZ2ZXNmWGlVQTFjVkJPUkppREdxaVVkMnVQakxzSkJTZEM4RllBWG1QZWRLeGJ0aXA5OC05dw?oc=5",
       "summary": ""
     },
     {
@@ -98,66 +498,6 @@
       "summary": ""
     },
     {
-      "id": "nt-65a70945d672",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-08",
-      "title": "Hickham turns language requirement into an adventure in Japan",
-      "url": "https://news.unl.edu/article/hickham-turns-language-requirement-into-an-adventure-in-japan",
-      "summary": "What began as a foreign language requirement led the University of Nebraska–Lincoln's Zach Hickham halfway around the world. Studying abroad in Japan challenged him to step outside his comfort zone, build lasting friendships and discover a newfound confidence."
-    },
-    {
-      "id": "nt-6996dd227865",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-08",
-      "title": "Huskers document rare 19th-century German half-timber house",
-      "url": "https://news.unl.edu/article/huskers-document-rare-19th-century-german-half-timber-house",
-      "summary": "A rare 19th-century German half-timber house near Western holds clues to how Nebraska's early settlers built their homes. University of Nebraska-Lincoln students are helping uncover those details, creating a detailed record of the structure that could guide its future preservation."
-    },
-    {
-      "id": "nt-8e27d7f5eea6",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-08",
-      "title": "Are you ready for winter and weather-related news?",
-      "url": "https://news.unl.edu/article/are-you-ready-for-winter-and-weather-related-news-1",
-      "summary": "From snow-day alerts and canceled classes to remote work and campus events, here's what students, faculty and staff need to know when Old Man Winter puts the brakes on university operations."
-    },
-    {
-      "id": "nt-63291ab16192",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-08",
-      "title": "Nebraska's computing faculty explore new ways to use AI in the classroom",
-      "url": "https://news.unl.edu/article/nebraskas-computing-faculty-explore-new-ways-to-use-ai-in-the-classroom",
-      "summary": "As artificial intelligence reshapes the computing industry, School of Computing faculty are rethinking how they prepare students for the future. Their approach: teach students to harness AI while strengthening the critical thinking and programming skills it can't replace."
-    },
-    {
-      "id": "nt-b9075ea2d31b",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-08",
-      "title": "Nominations sought for 2027 Christa McAuliffe Prize",
-      "url": "https://news.unl.edu/article/nominations-sought-for-2027-christa-mcauliffe-prize",
-      "summary": "Nominations are being accepted for the 2027 Christa McAuliffe Prize for Courage and Excellence in Education, an annual award given to an educator in Nebraska who demonstrates exceptional courage, commitment and impact in their classroom and community."
-    },
-    {
-      "id": "gn-14698758d559",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "63-year-old Lincoln woman identified in suspicious death investigation",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0sxZ3dtWXdFLXRBVzhOZlRXM2VRQm5zUURDcXZ2OUdjTHYtV2tJekE3V1JtSUoySy1LeG1rdzM0QV9mbUFlZEhwTFJOUjNsRDJxbmxLWjJsQ1NSOXFQeDZ4dnEzS0FtYjVWX0hHNU5rREpRT2R6dVB6RXoxSVVDYVdZR3lnb2xOS2lzSjJQNVNBa0pHNnQzX1RmdWpCOHlQbTU0ZFZ30gG6AUFVX3lxTE5VQUc0NGxxb2lwYVh3RVZfbklhSTEwUDlESUVCaHZhT0JaUXRRUmtRdEp2eURtOGxHdmFhajBfWnhsamdDNlVMQzdEelFqNVotZVpwNlZ3eTFiYlNlNXgyWU9VbS1mSWVFcVlMUjhnMEt3YUp5ZkVMRGJlR0pDbHp2UGt2bVdlSGpmb0xkOUtnWmJOV1hTQ2ZoZ3U3dkhHQ0lxTjJGU0NxZFJDazZoamY3Y2x2TDlSNnMzdw?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-50d1adf46fee",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -168,16 +508,6 @@
       "summary": ""
     },
     {
-      "id": "gn-0ad102ab1da1",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "Lincoln man charged with first-degree murder in death of his mother",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNS16dXRQNGUyUE9fSUN4NVVOVHA3RTRDQTRUTUEwTERBR3p4TmpMYmdhNllFTTlBUXphMUZpWTlDSU9mQUFuM2J4M2lZMmN5QzM5dTBhQkFfdVp1MmtzSWs1dE1NNkNvS0UydU1qWjRwVTNMWVI4QlhubHhPYXJyYTJPRzJweFlMVWZkb2Y4dkZRZ18zeE9lcHQ1Q2s2Z9IBsgFBVV95cUxQaUtkSjJJNHZhMWtjNjZ2dTZpR25MUnNZbnBHZV93Mm9jMkZNN0w0d2E1N0ptb3lvRjJxM01WRzB0cThVLUsweXRpQUc2VkNoekRDbllVaERqdl9iX3VPMEQ3LWdhOXRIRDU2amhuZE1aZ2tfUEtycFd1enNTX1lkSHZfMmIwMWNOMXN0eFYweld2OUZRc00zc2hCM3M4NXpkRGdJaDUwb2dEOG1tblZTN2Vn?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-9d1c49df0588",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -185,6 +515,26 @@
       "date": "2026-12-08",
       "title": "Nebraska retailer says hemp ban will cause her to close nine stores, lay off 36 employees",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXhyZWNlNE5kN21zcklRU1RNNVhyYkxhMkZDUG50eFg1bC1qRVlYZ3lyamZwTzlVemNzU01oN1pHa3UwcVJBRGUxZDU1YXZSZnZ2SnRRNXFIU001MGxoc2VqM21CV3RacUVTNDUtdEZWQTBBdkVOVmxRREVycVBjbDdKR0FTb3dsbTJleG9FbDAwOWRwUjhTWVh5d0xJcGdBSEQySFJKVFNMMVlqRDE3cF96NG1TS19EZ1RmeFRn0gHSAUFVX3lxTE10aERKcUVNZEZWZ1hfN0l5bWpFOWY1NXZ4R09ZQ3o5aUtlaVppWEdVRWZoRDVSQi1nWWhVWmFmeF83VEtHX3kzTUNCNGNVV1JZaWg3TmxtcTRtR1doeTdRbTJNUE5xc1BJdGhBQXFwNGxwb0RxSG9DVDVXTktfamJxMHZKNDhELVQ5TVphOVNPRW40Ti1hblgxMTlOc2RneGF2UEpWTkdnV19kejdIVVZIa01abHc3YndKN1ZWOUZNUTdRRnNoVlhjWEZvaFVZZlFwZw?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-52e0536c789b",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-08",
+      "title": "Alliance police chief calls for stronger teen intervention after 14-year-old’s DUI arrest",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGhqQmRFd3FBRFQxUmhnYndpMjZvSDdZdlZmcmRadG1kUGhWRkstSXJIOW5EUHhOUnRvb1RieFJXV0t2V0ZpZnk1RW13TTRvTTc0OFpYOVdMQjNBV2tOZmVjNmFzUUx5a2JYZ1ZQQ2F4cUxoWXpMR1A0NjQ2MF9ERVpNS3JaSkx5ajhDdWQ1NmVxQV9FeXdjSnRfbXk5M1BMcUU1V1BOcWIxZUNUVHMxUUthaHl2LXlqS3RDZnVET19pZ9IB1gFBVV95cUxOc3pBSk1BSjU5amUwRVFYM25hUzBFZGdQQkthYjVIX0NLZmNiVW0wMjhpUEJZSlcxakFWR0RkNU1sSTdqN182TG5xOEFFU0kxNElPY2hJVTZWOXRSUl9xQ25FYUtwRTJwVkhpVU5UeVlvOXpzVmwyVnppeGp2Z0R6ZGowTnkxMjBPM0RPaDhZakpWTUtkSkV4UGN5RGpOU2xfbjIwZzFsUWR2ZVQ3REszWTJKMU9ZV3pkd052ei1URXkyZXpiQ3pvN3RaTU4zNk5neS1mSnp3?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-0ad102ab1da1",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-08",
+      "title": "Lincoln man charged with first-degree murder in death of his mother",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNS16dXRQNGUyUE9fSUN4NVVOVHA3RTRDQTRUTUEwTERBR3p4TmpMYmdhNllFTTlBUXphMUZpWTlDSU9mQUFuM2J4M2lZMmN5QzM5dTBhQkFfdVp1MmtzSWs1dE1NNkNvS0UydU1qWjRwVTNMWVI4QlhubHhPYXJyYTJPRzJweFlMVWZkb2Y4dkZRZ18zeE9lcHQ1Q2s2Z9IBsgFBVV95cUxQaUtkSjJJNHZhMWtjNjZ2dTZpR25MUnNZbnBHZV93Mm9jMkZNN0w0d2E1N0ptb3lvRjJxM01WRzB0cThVLUsweXRpQUc2VkNoekRDbllVaERqdl9iX3VPMEQ3LWdhOXRIRDU2amhuZE1aZ2tfUEtycFd1enNTX1lkSHZfMmIwMWNOMXN0eFYweld2OUZRc00zc2hCM3M4NXpkRGdJaDUwb2dEOG1tblZTN2Vn?oc=5",
       "summary": ""
     },
     {
@@ -208,6 +558,16 @@
       "summary": ""
     },
     {
+      "id": "gn-6115f054e490",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-08",
+      "title": "Chandler police ask for help finding shooter who killed young man",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkZCYUlkVTFYZHZDdzlZdFI2b0xGLTg3ODk0Q1R2dmg0aTBPcWplc2plbEQ1Z1RWV1FGZWNyZ3FIazlIdjdsbHRzRW5zNi1vVE54ak9SX2ZRR2hrc25SR3k2N2UzNmVBWkZSVGtPWUVKZkVTOFVmMzVScDlJRzl1NVZ1eWFpNzJrUXF2RFhsR1V0bTVTNU9GU2Z1YUZUcU1JckxxdzFn?oc=5",
+      "summary": ""
+    },
+    {
       "id": "gn-fefdac1cc719",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -218,23 +578,13 @@
       "summary": ""
     },
     {
-      "id": "gn-e4e1020d86c8",
+      "id": "gn-14698758d559",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-08",
-      "title": "Police believe deadly Ohio school shooting was 'targeted attack'",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmRBZ0M2RzRhZzBsYlZ6TU1SWHhyRU4xQ2tlWFFYZTdPZzF4U21qOTNudmpXMWM0elQ0Wm95WTZtdFRySzVzd1NDWmJfcWFiYXRvcFMzZkxFNUVQdG1Bd3VzNXk2dm1MNlItV2dYVlE4MWMxZFExQTBPWVhMVENNUGV3RnJiY3N0cFRROW9xdzJTS1RZSXlrNlI5RW1DVDdQRWluN3d0aw?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-2eb35f01583c",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "Mesquite police arrest vehicle burglary suspect, recover $18,000 in property",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS1htRklJVElHNHFJYTNYMjZLZTl2Vk10WFVlZjBXV1RlSlJpU3hjSFpmVnFld1J5ejBPNXFVNjhwNFF3R3Bsb0lJMjB0Z3NpWXRmQnNhbm9VOFExNm1pX2h2cUVKMzBFNGRQaHRvZXBfS1lNVTFGdlF0dHczQXpoZWxjNEpJTFp0bDVoSElZaWtnQ3R2bXhVSWlfUGE3RFVMMFBlT2gydmhWcmRPS1MxSjBn?oc=5",
+      "title": "63-year-old Lincoln woman identified in suspicious death investigation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0sxZ3dtWXdFLXRBVzhOZlRXM2VRQm5zUURDcXZ2OUdjTHYtV2tJekE3V1JtSUoySy1LeG1rdzM0QV9mbUFlZEhwTFJOUjNsRDJxbmxLWjJsQ1NSOXFQeDZ4dnEzS0FtYjVWX0hHNU5rREpRT2R6dVB6RXoxSVVDYVdZR3lnb2xOS2lzSjJQNVNBa0pHNnQzX1RmdWpCOHlQbTU0ZFZ30gG6AUFVX3lxTE5VQUc0NGxxb2lwYVh3RVZfbklhSTEwUDlESUVCaHZhT0JaUXRRUmtRdEp2eURtOGxHdmFhajBfWnhsamdDNlVMQzdEelFqNVotZVpwNlZ3eTFiYlNlNXgyWU9VbS1mSWVFcVlMUjhnMEt3YUp5ZkVMRGJlR0pDbHp2UGt2bVdlSGpmb0xkOUtnWmJOV1hTQ2ZoZ3U3dkhHQ0lxTjJGU0NxZFJDazZoamY3Y2x2TDlSNnMzdw?oc=5",
       "summary": ""
     },
     {
@@ -248,26 +598,6 @@
       "summary": ""
     },
     {
-      "id": "gn-b3113379c840",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "Gender reveal prompts police presence at Gracewood Elementary",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzhxdjBVaWRKNlJPQnZ4XzdENXZzOW1mT0Y1YS1XLXB1b1c5Ul80dDkxdFcwR0pzRm1qcGZ6cE9xa3YzZHp3dnVhVmRiQ04zdF9BczBVRDlhdkVuWng3b0k0UTVyTXE3UW1VMlJVOHpQcndqSG5NWENMaDFiWWVWV000T3d0dnZBNDZSY2pVWGR5blhiSkN1RkZNSGNOT1NHc3c?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-52e0536c789b",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "Alliance police chief calls for stronger teen intervention after 14-year-old’s DUI arrest",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGhqQmRFd3FBRFQxUmhnYndpMjZvSDdZdlZmcmRadG1kUGhWRkstSXJIOW5EUHhOUnRvb1RieFJXV0t2V0ZpZnk1RW13TTRvTTc0OFpYOVdMQjNBV2tOZmVjNmFzUUx5a2JYZ1ZQQ2F4cUxoWXpMR1A0NjQ2MF9ERVpNS3JaSkx5ajhDdWQ1NmVxQV9FeXdjSnRfbXk5M1BMcUU1V1BOcWIxZUNUVHMxUUthaHl2LXlqS3RDZnVET19pZ9IB1gFBVV95cUxOc3pBSk1BSjU5amUwRVFYM25hUzBFZGdQQkthYjVIX0NLZmNiVW0wMjhpUEJZSlcxakFWR0RkNU1sSTdqN182TG5xOEFFU0kxNElPY2hJVTZWOXRSUl9xQ25FYUtwRTJwVkhpVU5UeVlvOXpzVmwyVnppeGp2Z0R6ZGowTnkxMjBPM0RPaDhZakpWTUtkSkV4UGN5RGpOU2xfbjIwZzFsUWR2ZVQ3REszWTJKMU9ZV3pkd052ei1URXkyZXpiQ3pvN3RaTU4zNk5neS1mSnp3?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-23dc6c74304f",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -275,26 +605,6 @@
       "date": "2026-12-08",
       "title": "Hamilton police investigate stabbing",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXoyODN6MTFqUm1hcEhzSjBKTkRpa0FsXy16M2s0Nl91U0MxSWQ5TXRlVU1rZmhvT3FVblotYmI1cGhaLVhuM21NVTFSZnkzSTV3WHNnOVNCMkxSdDZ3NE1uMFJDeEktUVYwUG5CUXBjWE5xSWFpTkFMU2piYU9LTFBLWWU?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-5d4253ec5c72",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-08",
-      "title": "Gender reveal prompts active shooter response at elementary school",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjhaTDVoVlFUYlJHU0d1VlZjVkR1cDN3QzRNNXJtOW45cWduek5XRGpCY190Vy12U2s1eXdNQ2wwWk5oRkFIclN0S0VxUU0xQ09Ed2tYUkVPMmZ3NmMyMzVCc1hSQ3EtYXpXRnY0ODRYOTBfUUlYb0VkbU1Fano5TjYyUENZWlFFUVJWRjJEZEp1NlJBT2tXWkxkdF81ZlVh0gG0AUFVX3lxTE9MSVFfYk9odmt2blZacndNVm82QXIwQXVjQXh5VEZZYjcydktHYXpLekxsbFlkQW5wbG5PWTJzajdjZU9kWldTN2FXZDhjc2JGZUJHUGNHM1FLUmh6RDhVNXlZbmotTmNJcDVVN1dFU21ENDk5cFFqSkExZS1ycDEzWUw1bnJvN0J4ak5zdXpwUTZjWHE2MFMwc2ZjV2FNa3dCTE5jb2x3UHlkWWd2X2UySkliSA?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-7eebc8fa7036",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-08",
-      "title": "Fried chicken arrives. Here's where to get your Chester's fix in Lincoln",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFF6c0tOUmI0czl6MHBpVVQ4WXFnVW41bFlvRHg3Vms2Tmo3bm0ta1ViQ2ljSTBKQ0V5c2txOWNiWXhieWdRZlVQaWZKcmdLVC02Q2NGa2dqX1MtY0FRdEpYMTB3MGlEXy1nUjNJU1BTOXVSVDFueEUtNkRLQXplY2duV1JDZ0hZd01CdWNsaGR3N2FJR1o2MjIzY1dNOURTRU9hWlQxbHN6YUZORmc?oc=5",
       "summary": ""
     },
     {
@@ -308,13 +618,13 @@
       "summary": ""
     },
     {
-      "id": "gn-3e5f8a385245",
+      "id": "gn-ac97315067fe",
       "type": "news",
       "source": "JournalStar.com",
       "domain": "journalstar.com",
       "date": "2026-12-08",
-      "title": "John Wood, former Lincoln Airport executive director, dies at 77",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZk9XNmhqYnF2QTdvMFJ1cTVLNENNb2RzTlVkeFJfbk5CeGkwdldORWlPczlPanVEUXI2MTRfSTh0S0Y4NEo0MlpVSmhwdF9kYWdKRFJzdVgxYnIyZUJhcG16ZWRrbkR3Z0dOTkhlSzdSRUZ1SThvWjcxZVdNak1jSFpnbmNzTE9HTEFtT29ObjJtZnFRRHNIeQ?oc=5",
+      "title": "Hunger doesn't take weekends off: Meet the woman feeding Lincoln's kids",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVdPSkxHOWJ2Wld6MTBNX3NVbnptQnZWMC1mbUQzc24xRS1kY1RtaU9SQzQtMUtRbEMwaE5FR0NtZzBvUEhRQjRBS2ZOc0IyNXU3UU1zV3NGdzVHdnRqd3V1QlRFZU9wQ3ZsYjRmSWpVMjhCWWFTRXphZVBGRUpOTmRTWExtSUtGOE5OSQ?oc=5",
       "summary": ""
     },
     {
@@ -328,14 +638,34 @@
       "summary": ""
     },
     {
-      "id": "gn-07a7978e07e3",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
+      "id": "nt-65a70945d672",
+      "type": "official",
+      "source": "Nebraska Today (UNL newsroom)",
+      "domain": "news.unl.edu",
       "date": "2026-12-08",
-      "title": "Omaha City Council approves land purchase for Crossroads public safety headquarters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGN6WVpwdmM2VWRBalQ1RWJzSFZuYW1uZ25idVRyUDNxT0Z0UWhrdW9NUGdjZ2pUSmtSLThISjVMUWRaam5Ea3dUMDdzd1pfX0x5NC1tNWVNZ01KUEtTYVRhOVlTZEhrZ2N2YzRRVGFPTHdNNWRIb2pDNlRyWDBZbmotNjJqZWZaTXZvRDludElCaTY2aDhndDdrZXVPTEMta20zTw?oc=5",
-      "summary": ""
+      "title": "Hickham turns language requirement into an adventure in Japan",
+      "url": "https://news.unl.edu/article/hickham-turns-language-requirement-into-an-adventure-in-japan",
+      "summary": "What began as a foreign language requirement led the University of Nebraska–Lincoln's Zach Hickham halfway around the world. Studying abroad in Japan challenged him to step outside his comfort zone, build lasting friendships and discover a newfound confidence."
+    },
+    {
+      "id": "nt-63291ab16192",
+      "type": "official",
+      "source": "Nebraska Today (UNL newsroom)",
+      "domain": "news.unl.edu",
+      "date": "2026-12-08",
+      "title": "Nebraska's computing faculty explore new ways to use AI in the classroom",
+      "url": "https://news.unl.edu/article/nebraskas-computing-faculty-explore-new-ways-to-use-ai-in-the-classroom",
+      "summary": "As artificial intelligence reshapes the computing industry, School of Computing faculty are rethinking how they prepare students for the future. Their approach: teach students to harness AI while strengthening the critical thinking and programming skills it can't replace."
+    },
+    {
+      "id": "nt-b9075ea2d31b",
+      "type": "official",
+      "source": "Nebraska Today (UNL newsroom)",
+      "domain": "news.unl.edu",
+      "date": "2026-12-08",
+      "title": "Nominations sought for 2027 Christa McAuliffe Prize",
+      "url": "https://news.unl.edu/article/nominations-sought-for-2027-christa-mcauliffe-prize",
+      "summary": "Nominations are being accepted for the 2027 Christa McAuliffe Prize for Courage and Excellence in Education, an annual award given to an educator in Nebraska who demonstrates exceptional courage, commitment and impact in their classroom and community."
     },
     {
       "id": "gn-e68dae509259",
@@ -346,16 +676,6 @@
       "title": "Innovation Studio earns $3.8M grant to design 3D models for blind students",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjFfb3FBMFdaTnEwQlE0YlJLeHRSb3NteW5YLU1xWmV5bG1wWnluTU81TW9XN3NmSTctNnM1U1pjX3ZUbXd6SDNTLXBXSVhURFFrZTVPVDJvYTVVUW5VaHZEcEtBTHpqSm1jdW5PSzhIZ2toQmtEQ24yY1hPYldZRHdTTzRDbzJHc2U5TmwtUFNzV2EzNENWVlNmNUc2MkJJeWhB?oc=5",
       "summary": ""
-    },
-    {
-      "id": "nt-72b75e7c2130",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-07",
-      "title": "Nebraska to award 1,100-plus degrees in December ceremonies",
-      "url": "https://news.unl.edu/article/nebraska-to-award-1100-plus-degrees-in-december-ceremonies",
-      "summary": "The university will confer more than 1,100 degrees during commencement exercises Dec. 18 and 19 at Pinnacle Bank Arena. Timothy F. Clare, chairman of the law firm Rembolt Ludtke and a University of Nebraska regent, will deliver the keynote addresses."
     },
     {
       "id": "gn-cc8063e5563d",
@@ -378,16 +698,6 @@
       "summary": ""
     },
     {
-      "id": "gn-ff5bc0795db2",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-07",
-      "title": "Groups urge Pillen to opt in to Medicaid work requirement delay",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm9wQWYxRUllUU1JOVJERXBOc0g2b2E4czJTaFNTekphQWNnTXZHZ2lReENpTWtScUJPRG9HVk9JMVl2VWZEZndUbTNESWtZRV85eGpJNWFJNU1YakQ0dER5d3g1VjVkNXE0VE9DUnc1R01HNlJtZWc3Q1B5ajJvZVZFRkNtWWU5R1IxMnZjUm5IbVRMMU9iMkVoUnljaXpiZ1HSAbYBQVVfeXFMUHQ2bi1yVVFNa1ZQUHUwVllEcHRFcmtxUXdrUzJ3bnlpZjVjbUdvejhGbnZzZV9YQUE4eFNFTWV0MEd2NnBjLTNsNVBFMVpSdWZhZnNoeTF6dUVYQTVQMF9DR2ZIUWs0WnMtYXBWbzJYZlFXN0JrdzRwN1dYcm1fOGNzWERWc0gwOXFHT3YyaTB6Q1loejRlaFJaMl9OaUdiNUc3YXZpd0V4R0J3WEZtZ255c1ZiZnc?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-963d4c9351e8",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -398,13 +708,13 @@
       "summary": ""
     },
     {
-      "id": "gn-cc9e518f9be9",
+      "id": "gn-ff5bc0795db2",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-07",
-      "title": "Passing snow and rain showers possible by Wednesday across Nebraska",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHFtV3IyNVpja21ESE9nUkJEbWxBM3pLQlBWYjNSZW84NnNIMDc2SGhVblo4aVVvRXZfa0k0ajJEdzZiaWFlVmYtSXIxdllVWVpGeHNCcmw0NmVkSW1zSmc2QXBwNzloSGhtWHBFMjVGa2phMFB5WHhqRkU1YUxZeDB0UmpDcEZRQXR6VVI5ZFl6dGFpY19HNGpuTEdyNmVj0gG0AUFVX3lxTE5GOXBEMWUxSTNvMm5vRzU0bGlJUDZDR2Z6MFc4TFp0MGtDS005OWpRVk1JZFh3a1N2d01zZ0JjNjI0ZFdOMzhtV0Noa2JUWHdFQTB1dTBoVGo1YWlRV3dhazVQUm9GMEhRcHlCTXRMZWxOeHo4aW1Xb3ZYcFBUaFlWRG11NTY3dHIxZEpRSzM2LTJDTWNKd1E2MHZtMjh5NmRmSU1BVmZnbk00aVJwX3dqYk1VYw?oc=5",
+      "title": "Groups urge Pillen to opt in to Medicaid work requirement delay",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMm9wQWYxRUllUU1JOVJERXBOc0g2b2E4czJTaFNTekphQWNnTXZHZ2lReENpTWtScUJPRG9HVk9JMVl2VWZEZndUbTNESWtZRV85eGpJNWFJNU1YakQ0dER5d3g1VjVkNXE0VE9DUnc1R01HNlJtZWc3Q1B5ajJvZVZFRkNtWWU5R1IxMnZjUm5IbVRMMU9iMkVoUnljaXpiZ1HSAbYBQVVfeXFMUHQ2bi1yVVFNa1ZQUHUwVllEcHRFcmtxUXdrUzJ3bnlpZjVjbUdvejhGbnZzZV9YQUE4eFNFTWV0MEd2NnBjLTNsNVBFMVpSdWZhZnNoeTF6dUVYQTVQMF9DR2ZIUWs0WnMtYXBWbzJYZlFXN0JrdzRwN1dYcm1fOGNzWERWc0gwOXFHT3YyaTB6Q1loejRlaFJaMl9OaUdiNUc3YXZpd0V4R0J3WEZtZ255c1ZiZnc?oc=5",
       "summary": ""
     },
     {
@@ -438,16 +748,6 @@
       "summary": ""
     },
     {
-      "id": "gn-7a7db05e4812",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-07",
-      "title": "Man wanted for punching 1-year-old girl in the face at shopping mall, police say",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBxd0p2dHYtaVd2VFNJOXJQY1BuZm51aVgzM3hOa19QTDdmRThzb1Joclk1TlZvTERQYmdoNVlnZHRhTFFJMDMyUmMycU8yTTF4NHNLYzJYYmxjcmhiZjVUNzIzSld0LU43bTA0Z2hXTWhzR2dIQ082V3NnbTBfeDlTQWtldDI2b3ZQNkdMMnc3ZTRlM1IxbDNVRkpZOXRrMWRR0gG3AUFVX3lxTE5jZ0I4U2sxM1dWWVhGMmJLS2xTbUNQcDNNZElnRFVXaEJoeXZma0RZaUZkNHV5UU5aajU2VXgyZjFPQ0k0LTVBSURkcUFwb2NQcmlvNk8wZTZqaHNQT3JqWjdiODdLcjlfNmNvWUpMLWkxX3R5WGY5STMyNzRNQ1Q2TmlnUG1iOC1WNThYdnRMT1VNZE1uYU1va3RmeFpRREhybEFGVTFxQWdfdlFPTWxFQzN5MzJOcw?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-9715b43fc0b0",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -458,13 +758,23 @@
       "summary": ""
     },
     {
-      "id": "gn-7897ec9600e2",
+      "id": "gn-57608519c95b",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-07",
-      "title": "Flock says alerts are just leads. Body camera video raises questions about how police use them",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYWdSSkZUT0dsMnJCSzJxNDFOVGFqTDhIRjRxOVY4TTVNcEZNM0EtdklGblU2X2pXMFY2TzJTamFuYWpLaEdLc3FpSThoSDA0M1p1Yk42em5HSk5SUGd0QVRuQkkzcHBwLWxGRnlJSUNubFNTWjdQbE5tR3ZKV3JpSjZvNk02cWVzR1E3OFN6dVZtdTctenBmU1VoQVFLbVVDNUtfVEdxQ0diM0tNTjhYdkJKNUVQazJLSXVneS1ZNEhNX2xPQkVGRFhSMExUUGVp?oc=5",
+      "title": "Child dies after attack by family dog in Tennessee, police say",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEp2ejhIaHZab0xIcUlMczFzMTFDRTVwc0RLeElvV1Q1WWRmUUZQMktYRHc1MjNYc0I3aURtZWNaRERsRlJxVUVCd1hlWmtKMF84a0lGNEtsNlVNMzZROGFMQUJQRzhnNGE1SkE3Q0ZhdGJDLXVWSW1aSU9vSG8yUlQ0X3hIMV9ZTEJ1djl5NVRjeEhwRnlIWWF1QWxBQmVOT3c?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-8117ae9b9b43",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-12-07",
+      "title": "Deer hunters charged after man in hunting party shot and killed",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmJOZHhaekhvWTdCWTJsZjRNcXVRT3pMZ2NWSWxiQVloVEFzdmRsZm53ZlZZeUtDV3BIV1lsTnZ1U3FCUFVfcjFVWmdLdkZzandkQkk3RTgyc1F2Z2FCbWtKSHB0TG1JenI2X2otZ2U5ZXFfUVA3QzRERDdMSWUxWmlXeV80SG5kNkdBMmhKelJhV19xeDBJ?oc=5",
       "summary": ""
     },
     {
@@ -478,16 +788,6 @@
       "summary": ""
     },
     {
-      "id": "gn-319eb4996629",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-07",
-      "title": "Homeless man released after allegedly bringing loaded rifle to college",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTVlVVFySVNzamtCNmo0T1h6cVVJcmFKQ0FVZXBtS0VJdUstRmpsQmNEdmVBREZsYmtXYXBRc0hBaVZwckluZmUyNW1rTlVhX2JrX1pJdE1FcWR3ZkhKVGc2R2ZaMzN1WlNSWnliNFRtMmZFSkVaVEdYV3Q0UXZLODE4V3lfLTN3LS1rOUNwYU5aSVU1ZDRObUpnS3ZYeFkyZy1tOGZB?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-a88dc0e640aa",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -498,33 +798,13 @@
       "summary": ""
     },
     {
-      "id": "gn-e9041a54a9c2",
+      "id": "gn-261c34cfe09f",
       "type": "news",
       "source": "JournalStar.com",
       "domain": "journalstar.com",
       "date": "2026-12-07",
-      "title": "Nebraska Economic Development director stepping down next month",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmxjTEdlb2JqZDJjbTZIUlBVc25TUUMtOTRianVSSFZiNWQtVjNhUFhxWnExcGdWOUFUY01LMG5LN1pjZDBKOFl6UEpvV0ZwWXRJT0dlM3YxMEZaSUJpV0tnNm5FVXBQRTE5MXZYQVpzT29BZ3hMQ2pKdEd5Z21STHNRbDdmNjVpSWxSSkt0S2paQmlvS0RBRUx1ckpfWHVMLUFOam83YWVwVDhza3BreTRSOA?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-386b2eba9f1f",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-07",
-      "title": "'This is everyone's problem': Nebraska lawmakers prepare to close a potential $2B deficit",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3BkZUZzYkNSYnpWTWFaYVpNTlJjRXgtYWdfOGZqZXdJNHlLUklQdWU1SVdJLTEwVjFSdVBLM1VyNVdtWm5HLU5pcVRiZDdDbTdtMktia1FaemoxeS14X0ZVTzUtZ3FjTDd6LTdSV1k4R01YTnlTNnlvSjBVRHhZbldnY2tkTmRGaE8tN0JZNmFRMEdEQkpHVHN6R0ZiaXN2Si1sUkU1aU9IV0VCMUVud1oydw?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-9ee8b24574ae",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-07",
-      "title": "THC-infused drinks could soon disappear from Lincoln store shelves",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHJGVWVuaF9iNXRFbm1qdGJ4RmhpTk5wTndHcmo0LWhyS3lpeTRNWXBPU3llWGdwb0lKUTIzTkJEYmNpci1rVzk1VFZLZFc3MUYzZG9yWUJpd01paU5vRkwyVnVISGYtZzRWYzNXeGt6dXV0VVJIeGprTUV6bTBKbWRqendkRlZSUFg4eDdXZjVpODBra0ZJaw?oc=5",
+      "title": "Remembering 'Dr. Bee': The Lincoln principal who made school feel like family",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEw0bmNXcjVINmFxa2paaDRqbm1OTzdsOWJMVmNNTFdwNW42N2xZQ3ZuWDlvNFJQWWtGcUdjTG1MTjFYMlhPa0QySVFic2tNS2pBU19ZRGhDOVFBaElfVGNXNGNVaGJsREJ1Z0x0aFdGMG5VVGdYSFpqWnpwTk1EY1BwbEl0OHMtY3NGQ1ViYXFWalFmejVBX2Jn?oc=5",
       "summary": ""
     },
     {
@@ -548,16 +828,6 @@
       "summary": ""
     },
     {
-      "id": "gn-a638c8cc039d",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-07",
-      "title": "Omaha City Council to vote on property purchase for new Crossroads-area public safety HQ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDJMQmdOaGFKWjBoNWlFRFlQbE5Uc2tzdHJtTmdYbFRaeEJRRXcxaGIyVTJ6VmJDN1hnNWoyNWhmdmlKTG02U0Zvd1pYSW1DaTZCb2xuZmRfNmYycFRaRXNyZ2FUdU41OGFvNEtSbEFaWXpXdXBYWmFKZndfNEt0VHlCMDJaWmdwSm45LXVzQ1gzMEIyMTl6WjVTVXE5d2hIcFk4OQ?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-d45f93f83e70",
       "type": "news",
       "source": "Lincoln Journal Star",
@@ -568,34 +838,14 @@
       "summary": ""
     },
     {
-      "id": "gn-d13a08cf8fd6",
-      "type": "news",
-      "source": "Lincoln Journal Star",
-      "domain": "journalstar.com",
+      "id": "nt-72b75e7c2130",
+      "type": "official",
+      "source": "Nebraska Today (UNL newsroom)",
+      "domain": "news.unl.edu",
       "date": "2026-12-07",
-      "title": "Funeral services set for retired Alliance Police Chief John Kiss",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFpaQ0VpNzRpOVFUMzB0c1pWUG0tYVMtWks1S1YxTWJndUctNXlKNmg5eS1Tb1oyTE1GXzlqd2JfeW9LU1hhUE1rZnl2TjY3SGRQYUQzOEF6cktWOWpFRUhVY1piZ0hmMG1nTUxuODBBR0F5cEFOcGRTekdrNGJJcWFnbFl1MTIzdlpNaHZQZHJnZVNLbWI4V2VxeC1jZ1NQdENZQw?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-a380d98acfda",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-07",
-      "title": "UNL to confer 1,100-plus degrees at December commencement ceremonies",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQend5V2hXUUVKME5Xdl9DUl9NTHQzR29KaGdnZ19PR0NEWmhfR0s4bkFsTXdjcWoxcUJJNEhTbWRTRldEYnVVTU1mZWViRk04QlhtRmhtYldqN3YxVU5tS1czTUFJa0tXc29Ec2x1VFg5NzRuNDFlLXFRZC0taEIyWVFjM0M4MjZVWWlvdFJic3RUWFlydUk4OHpwWHhmYURSLUNWeUR3?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-50f8f8d1ef80",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-06",
-      "title": "First Alert Action Day on The Breakfast Show 12/6",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2xxeFFJNG5hX0RxejZxblkzWXBPT3UtRnJlOWQtUXRVWU9JbUJxN04zcmdDYVVxMWFIcERjTUwtQ0luX20xelZZaTZ5MTlhanhJSEg2OWRISWxzZTF3aGVqTkp3d1M3MW91amZvNlA3bno3cFBSUXA0Q0tBVjYyR05LYXFFaU1tdTdB?oc=5",
-      "summary": ""
+      "title": "Nebraska to award 1,100-plus degrees in December ceremonies",
+      "url": "https://news.unl.edu/article/nebraska-to-award-1100-plus-degrees-in-december-ceremonies",
+      "summary": "The university will confer more than 1,100 degrees during commencement exercises Dec. 18 and 19 at Pinnacle Bank Arena. Timothy F. Clare, chairman of the law firm Rembolt Ludtke and a University of Nebraska regent, will deliver the keynote addresses."
     },
     {
       "id": "gn-351627511b03",
@@ -608,63 +858,13 @@
       "summary": ""
     },
     {
-      "id": "gn-26856535ebf6",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-06",
-      "title": "Most Watched on 10/11 NOW on Roku (Dec. 6, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMVU4YmlOeUdLa0dSaUZtWmNiS0VTYW9jUjIyQzg1MUZJQVNoMHhWWmRZbHQ1djk1VlFqRmlxZTJwdmxueTNhRzZidHZhQ3JBclplMkpfUDNUTHhKclRZMFVodU9vRlA3Z2VSYXBiUkg1LTZTVlRfQ1ZVYno0Zw?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-1b542364f89c",
-      "type": "news",
-      "source": "Lincoln Journal Star",
-      "domain": "journalstar.com",
-      "date": "2026-12-06",
-      "title": "Meet the 7 players on the Journal Star’s 2026 Super-State volleyball first team",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRU1hOGNsZjlCUDV0eDNib1hIS09WSTV1MjhpZVZmSDRPN2pqakVCalF3YlRCQnhzdmR5YXlXTGxnWk9fMDd0dGw5X1VTNnd3NzBLSmszTWxjeDZLZ2VkQkdkVHEwNE9WZk5HZ2R0c1ZHUzhaNnRFdzhPSWhfNmtxMGltcEEzbTBxQWZMa2ZVSU1QUHBMM3I2TE00T3dkZ01EeVhqdllB?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-6a7c29ec2a85",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-05",
-      "title": "WATCH: Night Beat with Leighton Leatherman Dec. 4, 2026",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmpxbS1CbUhBeEN5eTFVeklxcWtNZFdJeU1pUVBJUHF1bS1uWXFwRHFfUUpaMm1SZ0xhMHp5cHZLRGJKODlMZUgwWkwzNWl2WFJyS0hfOUU2NTJUVWNRN0dmb250SGxCOFVabzg2S2QwN2xDRnJkSS1VMkxDbEQwTDZKVjhyYzEtRjFhaEx0bWotc2R6QWpJeGVR?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-607743c91f88",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-05",
-      "title": "Father urges gun safety after family says son accidentally shot self on FaceTime",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGJ5UUVCYUNFdmRzWnBPQXpjb2ZaYk9PYW5vRnNHRkVxVzM0cVZhVTZxUTIzdXdPRko5cWNmVndibk9IOGJxeHdGZmlTTlJoaS1WYUlqMXpsX19mNzczWWdZTzhPZHdmbEY2ZHdTYmQxVk9CdjQxX3VKbVpmUFVUQ2t0eHEtaUh2bEhXdFNCWTlJTGg1anU1alhfa2xZNXpicHFEM2JncVNlenRQa3hENV9nd9IBxwFBVV95cUxNYVlvZFdka0U0UVlNTTMwMUtKUzBCNUp6TW9tdXF1ZzI1UHBtWV9hN2I4ZmhzQVlOaC1CS3A2aGVkeW5KRDFzaUxXWmxlYTFWaFhUX0s5bkRwSkJqTjFQTTRZbGlOeEd3aE4xQ0JxeGVzUVZYcWZ3Y3UyV2V0dDU5a0ItQnJBenVaYmR1cW1pNUVoMlZrM2l0aTVDcDQxRlctN1hMRkdzOHNYQ0lhbjYzZk5GNUJjcUVlWVNnQW1XaHNTWXZtdW80?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-0fa44d75becc",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-05",
-      "title": "U.S. Army executes former Maj. Nidal Hassan by firing squad",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1VVWnlnc2FURG5IbHFtMTZxOE15V0pDal9TZi1xQWpSSGozWG5LMjJuMWpuUGM3bjA5MFlaZXAwV0s4eVJ1dURpNnhGUGF0ekRRMFQ1X0M2Y084TjhuLUJCaEtkMlZFdTVLWGJlbFZXX3ctczF5ZzdkZEFzX3h5VXV3bnhaYzhYeFZPYnBBLUVELU41UmpVcjQ4QXgwcVE?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-0ebc52d049a6",
-      "type": "news",
-      "source": "Lincoln Journal Star",
-      "domain": "journalstar.com",
-      "date": "2026-12-05",
-      "title": "Nebraska leads nation in drop in public food aid recipients, new federal data shows",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjh1RDBadkxpc1FRWHhKQmx2cjhhU1VNb1VjUm0wOEVBWFlzdTRLanRqME40X2dNcERaZlI4U0ZGVG9uMDdqMFpKOTJndXBRMWlnRXMxWEx6b2JISEhzZGNfQXllSFZuZURwOE5PeUxrUnRrSVk0S2xEMDUyb3FldWYxSXFpa1l5dXhSdDVjX2x6cmZuZ21LekZMZUV2WWVObFVzSXVLc3lLd0lBYkdfRGRKWQ?oc=5",
+      "id": "gn-be5e88aab36c",
+      "type": "official",
+      "source": "Nebraska Today",
+      "domain": "news.unl.edu",
+      "date": "2026-12-04",
+      "title": "Daybreak delight",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55X2p4ZXB3ejlQUVozTWFTSHUtVHFsNEJRZnRDZUNkcktOZ0dOV1VrZkpxajF3QXFYbVB2NnQ1S0NYRnl1bDJXYXVUSVl1bWxWbDFQZmhya2s?oc=5",
       "summary": ""
     },
     {
@@ -686,16 +886,6 @@
       "title": "Demolition for Big Red Rebuild begins Dec. 4",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1eFFqdDdxVUNJSkhxWmR1MlJOU0V5NUpDZkU5NFNsYmRScTZjb2xBS1pJUmdVVWFINVFtMmF4cWFKVkhKZmdiYlBtbl9SaWRHM29qd3h0MERncnRsSkFGbWdUa1JRbXRGSnotaFVzZHFMQkFON1pPWHdwLVE?oc=5",
       "summary": ""
-    },
-    {
-      "id": "nt-b9043b17efe7",
-      "type": "official",
-      "source": "Nebraska Today (UNL newsroom)",
-      "domain": "news.unl.edu",
-      "date": "2026-12-04",
-      "title": "Klement puts down roots at Nebraska and grows a career in horticulture",
-      "url": "https://news.unl.edu/article/klement-puts-down-roots-at-nebraska-and-grows-a-career-in-horticulture",
-      "summary": "A passion for plants led Haley Klement to Nebraska, where hands-on learning, student involvement and campus work helped grow her interest in horticulture into a career. The December graduate is now preparing to put her degree to work close to home."
     },
     {
       "id": "dn-eeb540753b0c",
@@ -808,13 +998,13 @@
       "summary": ""
     },
     {
-      "id": "gn-08cea8979a01",
+      "id": "gn-6cae1915db07",
       "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
+      "source": "JournalStar.com",
+      "domain": "journalstar.com",
       "date": "2026-12-04",
-      "title": "Two women arrested after shoplifting incident involving a 6-year-old in York, police say",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmp1RmR6ZEhBRXp4UUpYNVp4dkRJTWZOSWlxMFc3Z2V1VWtKWlRZNEpiTmtHTkZIby1tZjhmQmVzd0dKTmVhX0ZBaXhDMjUyWkkwSDFFcG1NZHhoakZ4d2NTRUhQWEQ5Z01VOVQ3NE1FT3NRWUpkOU85QjRsaDRMbHlMZU04bThGam8xbGc5bGR5SHlmaXJCSHpNVlZOeEplY3hMUTdndHdDSXFESWtpdFRCY3g2c3hVU1HSAc4BQVVfeXFMTkhvYkpKeGwzY291NFdsVkRWdzNJeGdEb2J5cW5oOGlKejBYbk5TenI5cGdNRHAzdjZObHg1SEk5TFYxc1haWmNEbGE5bXpiX3FTVUp1SzY3NnhvWEtUeXNicHV5QkdGVk02eF9QeHlpQWp5RUw5UWc3TGoydHBTUzZTeGxaVDhjUEoyekFoZ3MwVk1JZXF2TXRONzNkVVJmM2pQcXJkT2RHam5CakJuWE5tQ19DTzhCVzQ0WE9DWng1VnUzRjRMSWlVYkE1dEE?oc=5",
+      "title": "Lincoln school resource officer charged with child sex assault",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0ZWTktIWmNCQmlybS1Uek91MW1QNGo3bk1XajduTTJzTE1ybFFaRTFHMnIyOWtyd0VNam9jdWtaVVc2TndBUVIwTGVFUjE1ODA4M0l5aEJBUUREeXp0bjBvcWZXZXYxSjNTTkRKUFRfOFRIUnE2cmFZdkJCeHd0TVVfYjVqS1ppaW1nQU0zRVp0cjZMaTNiNkFfSjljZw?oc=5",
       "summary": ""
     },
     {
@@ -825,36 +1015,6 @@
       "date": "2026-12-04",
       "title": "How to watch Huskers vs. Miami on Dec. 4: Time, TV and streaming",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0V6TE5FOGFtZmVWai0yWW9vcmFpNTNxaVZGVmowWjJ6Ujl3WGpXdkczak8zRzlUeFh3bVp1MHFVYXNUa25aenRFY2VnNllDOEFRYVM4aXhpeEdZU0d3Rlh4TXdCTVhHMnVNajJqSDRCX2RkeldfdnNzUER0NldrcFFUd0ROODY2a0Z2Uk96QUxEM2tvRW12UjNrN3hvXzlT?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-0237d17cad0e",
-      "type": "news",
-      "source": "Lincoln Journal Star",
-      "domain": "journalstar.com",
-      "date": "2026-12-04",
-      "title": "Clare named 'regent emeritus' for long-term service to NU",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXpCcVE4d202YjI2czhxQlhXLVZLUlZnVGVNWWlhWldpS3gxeFl3SUZHcTdMNkN4NXdfMUdGZmVUS2tpV1lObWFBRTdiNzVzQ0MwbmhOTWtLMVpfUFphMTVXeXZiMXdGRk1wRy1Da0owZzZOZHcxTW9XVHpwS2VHNEtBV0J3Sm5pWGRVQ1Y1Z1pFS3A3RGZKeVBPY2NxUWY2ZVNPQTZ3?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-1eeb92b04463",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-04",
-      "title": "Letter: East Campus losing valuable 'third space'",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWU9kcXFZZlBaeGJvV0E5Z1FyRVdhWlh4Qnh5ZmxoWEhpM2pkTWVnQmZxc0V4VTVOb3g1Q0U5N0ZCeC1GRlVBazdPMDNWcWk0dEhGQzQ4enE2Q1YxR25iSHU4ZWpmeW5KVlBBbDh2M284MXBfaVh0U3VzdVpaaXJhbDJqNGZmVnFJem1RN09wb0hQbm8?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-c358e9c0f120",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-04",
-      "title": "UNL-MARY RIEPMA ROSS MEDIA ART - Ad from 2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPem5lcnlHelZPTHl4bVdhYktCbW1TV3h5eElFd3UzX2dHYS1PREMwU3RSM3ZYUTlNb1NXVFFOZjFKMldUbW5GVHFMeFdOMTd2M1VSY2FVWG5zS3RDVmlfODVGejNWSmVkQVd0TVVhd0tLWWpmM0R3OEh5Z1lTUFRsVE1YRzU0QWdTcnJnb2JwanJ6Njdx?oc=5",
       "summary": ""
     },
     {
@@ -935,66 +1095,6 @@
       "date": "2026-12-03",
       "title": "UNL has 3,000 cameras watching campus, none are Flock",
       "url": "https://www.dailynebraskan.com/news/unl-has-3-000-cameras-watching-campus-none-are-flock/article_88fc2d15-bfe6-4a88-95ae-20ad5dd5e950.html",
-      "summary": ""
-    },
-    {
-      "id": "gn-ebd612926fa0",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-03",
-      "title": "Warren Buffett’s legacy lives on across UNL’s campus",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXBGTUdmaTV4WVZMV2NucWpWSW82UjFiUlFYVlhVVnBaU2ZYT1J4TEJtc1pMZFFJTm5QNmJHRVFESnhwNTdoMFU1dXF3MEVQeUFCaVpoWjBUX2RBVkN3a1pIeXdQaVFraUZ0R1VoWmg4OU1TZmxnX2VyN0xJTHhzZ1hIUFItRlVUY2VF0gGfAUFVX3lxTFA2ZWN4bGJQendjYzNGeGR5dHFVOVBfT2dmaGpTR3RvMUx3TDFmUUhTZHhqeE1yOUpfT0had1lNYmptX0EwMzg0ZmZPRTU4RHVwXzFpYU9GQl9OZjZfakxWUDQ4SXVSUXlzNmh6dVNpNFlQTFBBWkZwY2RZa1FQSWMteXdVZ1dkN0NRdkRvYTRyRUlXY0FNZldnRE56aWJEOA?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-9b7abd7941b4",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-03",
-      "title": "2 Phoenix police o officers taken to hospital after crash",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUstVnY3R3Q3NXM2ZmpmX2hDdURmSEdqMmtoRy0tR19wMzZUMGg3M1I4VENIaEQ4YWh5YUdKZWlNYmhKVF9TWDRhUVNaZGd1WWVvaFliaE9nTUJmR0xUOTIyVmlIaHNZazJaUE00d01sdXRTQnBFczZCbEV5dEt3QUFRTzhmVThSc0tVTXpoeGZfalB2bWtGUHZId1c?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-69a685f0f4d2",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-12-03",
-      "title": "Warren Buffett’s legacy lives on across UNL’s campus",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHM4YlBTV3JrZE5LdlJOUF9aSUhaQjk4M3c2OHIyamZYZzdLa29IWTI5VjBIZDVmTWM0VFFqeUZRRjNocUV2VFRIaDZqSWFZbzVLWVliYlBqLVhQc3FwUVgwN3VXVDBFbG9TT0NTdDNjNTJfYTkxYkhpdDNjWlptVHpGd3BPWmFoZlFyNWp0RHRDNEk?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-495d72e1793e",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-03",
-      "title": "Transfer tracker: Who’s playing where in Nebraska high school basketball this season?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWpyMUVVdFZ2b1g3OGhGemNkVG1aYmhiZFB6TVJYZHhEY0RDTEhzSGhqM21RRU9pZFUtZXcxU0JneWVvYlNGbUNPd1RocEp6R2Jnc0swNWpyY0NpejNRcGdYUFBQR25CQTdxNVBIODZtb3NpWU5NeUs5eXA2RjBCb2dyRVhKekhROGJsM2FhTmwtcTBVU202a1V2XzRCWk4xRlhqNXVtc05oN3VjZ0E?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-23a226fca66e",
-      "type": "official",
-      "source": "Nebraska Today",
-      "domain": "news.unl.edu",
-      "date": "2026-12-02",
-      "title": "Warren Buffett's legacy lives on in generations of Huskers",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2t5YjVGNVRwWmM1QnZHOUZoZWkwaTZDU1YzdHRXT2ZoUnRRa2VESEo2SElnc1l4S2F3OUJxZEdkVktOZWNHTENlYW92eWl6Yi0xNmZ2Mlp2N3Ezb0hsRHlZOTJNNC1aVkxHVFRoX0N0UVZNSTZjeXFpbjN3TkxEMjc1TEYzWldkOEZ2QzNOOA?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-72b20552b761",
-      "type": "official",
-      "source": "Nebraska Today",
-      "domain": "news.unl.edu",
-      "date": "2026-12-02",
-      "title": "Strengths identification, development in children reduces support needs over time",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX01wTmNOWkY5WVZqT0RwelZtRGpZUjV2Ymd4SjZjY3JiMGNWSzV6VlNJQnE1YlZkRzI1cWNYWEQ0alEwX3BiMndPc2VqZDczZEliLUNIdFQ1a0c0U3V1LUViTGhKZFBNVkl2V0o4cGRZM1Z3VUJFMTZGNVJUQTZ0TDN3TUdtZzdEOGdBQlhhd2xMcGE4dFJ2WjZsaTZxV3N5XzI2SWpQTktFUTZpTEE?oc=5",
       "summary": ""
     },
     {
@@ -1098,23 +1198,33 @@
       "summary": ""
     },
     {
-      "id": "gn-6aef4f1e50e5",
+      "id": "gn-ebd612926fa0",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
       "domain": "1011now.com",
       "date": "2026-12-02",
-      "title": "Lincoln police launch first-ever holiday coloring contest for kids",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXp6ZHM4Y3c0aFpTaGZsdDBLMnVCYUstRXc2SWpCMGJlTjVFSG85YjNqMTFtMHEtVWc5RHdPWmRiWnozZF9sWnNlSnJRMDdRY2Q5bjhjUGJJazFLSHg0aVAxeHA5MGhSVG5BNWNITjd3Z1BsUkxxdGV6akU2eEJ4VlhFNHlla3dSVEFVdnppYWRNVDNVVVdKTmVZOE5rOFnSAbMBQVVfeXFMUDNVV0ktdWNIUUJIZW9XX19DMWtpVmZ2dVdqQ3BQb2NLR3R3QzNLWGQzbUZxLVR4ZGQ0aUZsM0RGOG44VjZmSkwtaHk2czBkNXZCX0djbHBYRkZjdFB6dlBuVU1UNlM1ZjVJWmRXNWprd25HRVNNaXdJZzhpSXlUWHprZTJpeVQ0dXppV2d0OVV2V194d0pXdF9uODlxT0FicVdSS1dkU1haRnk4dlBKUXAwaG8?oc=5",
+      "title": "Warren Buffett’s legacy lives on across UNL’s campus",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXBGTUdmaTV4WVZMV2NucWpWSW82UjFiUlFYVlhVVnBaU2ZYT1J4TEJtc1pMZFFJTm5QNmJHRVFESnhwNTdoMFU1dXF3MEVQeUFCaVpoWjBUX2RBVkN3a1pIeXdQaVFraUZ0R1VoWmg4OU1TZmxnX2VyN0xJTHhzZ1hIUFItRlVUY2VF0gGfAUFVX3lxTFA2ZWN4bGJQendjYzNGeGR5dHFVOVBfT2dmaGpTR3RvMUx3TDFmUUhTZHhqeE1yOUpfT0had1lNYmptX0EwMzg0ZmZPRTU4RHVwXzFpYU9GQl9OZjZfakxWUDQ4SXVSUXlzNmh6dVNpNFlQTFBBWkZwY2RZa1FQSWMteXdVZ1dkN0NRdkRvYTRyRUlXY0FNZldnRE56aWJEOA?oc=5",
       "summary": ""
     },
     {
-      "id": "gn-d53ac629e63d",
+      "id": "gn-27c80e0688f1",
       "type": "official",
       "source": "Nebraska Today",
       "domain": "news.unl.edu",
       "date": "2026-12-01",
-      "title": "Honors class explores the future of food, climate",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU0hTd0h2cnExNEpwTmpVT3hyZHFtcWxwMkxKRFVrVGRzQU5Ib1BONGRsZGpRd1BRZzU2aHQtOGxXTlNlNlFOZUg2V0VaWHNWbFhyd2Jna0dHZHZqc1JmTDI3N3dRWUNYaHNEU0FsT1M5UEszdVhzZDV3NnlXUzg3RXc2NA?oc=5",
+      "title": "Figure 8 racing team receives $10K sponsorship from Allmendingers",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXg5YjZrcWRZck5TR2RhVFhJRkM2dHJCMWl6YU5yZFZaSXdIa2VzbmxsTGhMWTcwektPRThSUEMzMXBPRkRyV0NDY1VHaTB5U1UyMEJoNGh2RmlXb0Q1eFJmU0hMVzd1QzBXQWJPcExCSHBCZEgzdGNYeUZlRmpKSXdTZVNuYmN1TldsSE5UaEROaUNLTE00TA?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-23a226fca66e",
+      "type": "official",
+      "source": "Nebraska Today",
+      "domain": "news.unl.edu",
+      "date": "2026-12-01",
+      "title": "Warren Buffett's legacy lives on in generations of Huskers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2t5YjVGNVRwWmM1QnZHOUZoZWkwaTZDU1YzdHRXT2ZoUnRRa2VESEo2SElnc1l4S2F3OUJxZEdkVktOZWNHTENlYW92eWl6Yi0xNmZ2Mlp2N3Ezb0hsRHlZOTJNNC1aVkxHVFRoX0N0UVZNSTZjeXFpbjN3TkxEMjc1TEYzWldkOEZ2QzNOOA?oc=5",
       "summary": ""
     },
     {
@@ -1218,16 +1328,6 @@
       "summary": ""
     },
     {
-      "id": "gn-0172b375279b",
-      "type": "news",
-      "source": "JournalStar.com",
-      "domain": "journalstar.com",
-      "date": "2026-12-01",
-      "title": "Driver dies from injuries after 'violent' crash near UNL's Abel Hall",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX01HYkNJNmRldE0zWjdMdl9ITDlmZ2tjOUJlTV9DNEhVZ0R0Z0hUYnpqU0wzNEdONXZ2TFJaS25BeWE4SWF3YUpBVEttdXdqZHdqMEVWU1Q5VUpNLWFzRGZKazhSUXJTa1o5YTJkaWJuQUUzNjJhdXZmR1AzUE1yUXR2cHh6SkI5RXVSaw?oc=5",
-      "summary": ""
-    },
-    {
       "id": "dn-8f68624977f1",
       "type": "news",
       "source": "Daily Nebraskan",
@@ -1248,16 +1348,6 @@
       "summary": "Between back-to-back classes, a part-time job, and whatever is due at midnight, finding time to keep the brain active outside of coursework can feel impossible. Trivia questions for adults are a low-effort way to do it anyway: no flashcards, no…"
     },
     {
-      "id": "gn-4af30713a6ad",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-11-30",
-      "title": "Police identify man found dead outside UNL’s Love Library",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlpnZ0R0OUpmX1UtQmlRWjNuOWw1aGJQd0xodS0xWVZYM2U2YnRWYjR5OTZRTzN3YmMyYUo1SnFqZTNETTRqb1VIWUF4V3pMdmw1VzMwV0RtdkRPekF1bzgtOEcwOVVsTVRfZ0F6WGk4S1YzWFVJakt0UnAyOU0wbzlDMlFrNzlLYmFFVzQwZmVST2gxZFZN?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-c793fae25b4e",
       "type": "news",
       "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -1265,6 +1355,16 @@
       "date": "2026-11-30",
       "title": "Man dies after rollover crash near UNL City Campus",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjU3VDc1R25nMHBITGRuamVPTm5SY2dVNU4yVVJQcnh1N0ZkNENmTjZ2eWpiY3p2ampCbmhnRFI4QjZrZC1TUWRwSnV5N1lwSnJwZG5jNTRDRWpVOFFIUUI2UV9pSHNXaEF5ZDctSGFld1A5VVhBUkEyY205SmRKV19LVVpGRk4wY21FRzlOQQ?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-4af30713a6ad",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-11-30",
+      "title": "Police identify man found dead outside UNL’s Love Library",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlpnZ0R0OUpmX1UtQmlRWjNuOWw1aGJQd0xodS0xWVZYM2U2YnRWYjR5OTZRTzN3YmMyYUo1SnFqZTNETTRqb1VIWUF4V3pMdmw1VzMwV0RtdkRPekF1bzgtOEcwOVVsTVRfZ0F6WGk4S1YzWFVJakt0UnAyOU0wbzlDMlFrNzlLYmFFVzQwZmVST2gxZFZN?oc=5",
       "summary": ""
     },
     {
@@ -1478,6 +1578,16 @@
       "summary": ""
     },
     {
+      "id": "gn-aa6f6e393ad2",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-11-25",
+      "title": "Lincoln police join nationwide campaign to keep impaired drivers off the road",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2hpTUFLaGxHTFJzZlBWM1FVLXNPb2t4R0lwcHpWTFRhc1hua21waVFvdXJZbjJZNm5nX3BrclhXUlk1cnlqdVduY0ljeWFva2JDeDQtMktiSUdrUk85bDduRTBhREtHNUZDVW4yRWowdTdlM0FtTXh1VjNOUHJpeVpkeFJySkczWm9ReW56UzZNdmQ2M3hLZk53VmtBVHdnTFRwZTJHMFJzQdIBvgFBVV95cUxOUkdENG5QLTBZYXB3TVJWcjFzZDU1SzdWUlJhSF9Wc3RXU2NRSzhzM2FJeTBlWC1MWHphbWdCWlZCNkk3MkhscE1FQl9FQTdhaTRKdUczUmRROWdtS1VUSXc4ZlZQb05RY2syUE1ZZ2ZaVUI1ODFtYVFSOHl1a0FYbzVuRTJoQVVmd2dpbjVONWl3aEVRRHgzaTZ0UmcxVFFnQUR1UUdoT2hMQlNjdlRCeUpOdWkxYmc3NG5kYmd3?oc=5",
+      "summary": ""
+    },
+    {
       "id": "gn-f0d1dec808c7",
       "type": "news",
       "source": "JournalStar.com",
@@ -1675,6 +1785,16 @@
       "date": "2026-11-23",
       "title": "Police investigate overnight report of gunshots in northeast Lincoln",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNER1BMUUNZaThTTWV4cWZRNThNTmdONTBkZlNqczVMZnFNWUNlS0gzN3BRV2RtZDhNLU14S21SeUlwTXM5aDYxb0xmS0t0SEswNEFuVEVDQk1JNzJVREVsQzB1N1pwNGZqdnlIMkxBYTNkZUlCaTFucXJYQUlsRVBPbHVUQWxicXR2Ukd3cnBvU3ZxRFdIa3NBbEMxSGfSAbMBQVVfeXFMTmtRM0p0Yi13ZDBkT19YLWllSHZsek11RjY2ZGZmOGd1eVZfRi1rZ0VNeU1iUHVJdGlqWU45X0pURGZYVjBXWW1PRThwXzZlamppTmhLTmFseG1DbjlVSzJKOFYtVEdNWGo3VHgxLXNXazFTSFp1dFUzNTFkdHE2M3BCc0RJWWdBZ1BBcXJqSFpyUF9fYkRfUWhuUXp5TlZiZkRONjk4cHlUN0pLQlFjWlhXVlE?oc=5",
+      "summary": ""
+    },
+    {
+      "id": "gn-eceb19c62901",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-11-23",
+      "title": "Lincoln driver fined for passing school bus with stop arm extended, police say",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeU5rWGc5SjB3VG1Ca3VreVFzWE9hUkg3alJpRVpaTGI4RTFwLXRXNGlveW5nSTlyZTNEMHdweGJ6T3FDSEFyUlc2b3ZrY3Y1RDNfeWZnSkU0cHdDZUowVEZ4QnpyamtLT3JTc0pjR2NTZ0p3TXNuN09kVjVqbUpyNzBWSlBaNTIwN1NfYWtsZHdVREpzbkJtWHhTT2RfaGRvaGV4ZHB0dHBXajlvQ2fSAcIBQVVfeXFMUHFyVl84SldZR2JzcXdFRXFnRHpKSVk1WUN4OExBU0V2aGJiSU9zM29UR290YnV3LS14ZGE0cUpjLTVjVEllTUI2OEhVV2o5UzV1bFdTMkM3UzRkRVRLUzFWLWI0Z2tCZFRELVRiS0tPTU5pTzFZcllTbm1IWFVxcFJOZkVCVU9IaFhHTTRDU1QtaVVtT2ljR3g4OG5nVTlYcHJHb3Btc1dSSnl5SnVoQXpnLVljWW02eE0ybV9POHd5MkE?oc=5",
       "summary": ""
     },
     {
@@ -2068,6 +2188,16 @@
       "summary": ""
     },
     {
+      "id": "gn-4e9deda2d6e3",
+      "type": "news",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "domain": "1011now.com",
+      "date": "2026-11-15",
+      "title": "Police search for man accused of breaking into Beatrice home",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlpmdmVDWnRKZk1SZEU4NlQ2SjNJWFlxcFA3d0poNVVEaXRWRWlIM2Q3R0NFTmJQNC1EaVNsWGlXbEc2alVRdHZaYUctZWttLVJ2Skd1cFlJQzhBcC1IR0x2STRnTmJoR3pvSHI1THAwd0JNeHVtOF9STkRhb1NpOEN6S1RDT0tLNnYtSGM4Y1lKMUnSAacBQVVfeXFMT3ZXVW5aNmlVWGh4d3hVQXpmN3lkMy02bEpvMFZ2OTNZbEEwT1NyYlEyc18zVlBpbnJSX1lpWUVZRlJQeFUwaTQyek01dDBMMWlIeUExS09zeldmc2hkVDdMcG4xM29OSTJEX1pLaUV1RTFDX2NRZzJLNTJHOWk5eVY2ZWg1VlBQc0I5TFJwZXRsTW1ZWnFCbmZaMTJ0OGVnTGdlc2dyVGs?oc=5",
+      "summary": ""
+    },
+    {
       "id": "gn-d144e4dfb05a",
       "type": "official",
       "source": "Nebraska Today",
@@ -2105,16 +2235,6 @@
       "date": "2026-11-11",
       "title": "UNL to open new cafe in place of Love Library Dunkin' location",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmxCblE5dl9yQ3QzS1VsZTVwU1ZMWXVjU2pscmlZWWxnZ25yQ1RCZ25uSWRMM21fWHl6RkNWZUc2bnFyMmxqZVRGeU92akpUY242Yk9hZ2c2NDA2NnlQczJpUG1PNHJxM0tJOEMxUVMwQUxEdlYzMWN0RC1nVXZjWFRmRE9oQ3pWT1BOTnVuQnNRSTFoZ0xYQkhSMGhRTkp3VXVHd19R?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-9b7127e6e6cc",
-      "type": "official",
-      "source": "Nebraska Today",
-      "domain": "news.unl.edu",
-      "date": "2026-11-10",
-      "title": "Wind Ensemble to perform Nov. 17",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00TGR3UnlzU1BNbnM2YjhISjcxdTh0dTdEVnFwRUJPU1NSSGNUeUJQdk05UGU2ZEkxMW5rNVNvWXkyRjNxNEp3dFptMDllTkQwZXNFX0NrOE1NMWJDT3JBQ3BabFZPUmFzSUpTRg?oc=5",
       "summary": ""
     },
     {
@@ -2158,16 +2278,6 @@
       "summary": ""
     },
     {
-      "id": "gn-bd4417dba11a",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-10-31",
-      "title": "Southeast Community College and the University of Nebraska–Lincoln launch On Course transfer pathway",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU9QUnF5MTZRNW1aZk1DVnIxVzdYNERjSnRsLU5LbDR3WGFydm05YWgyQ2NKUUhiUHN2VVhpS0ZmN0RvVWpjMHdQUW5UYVhFRzNBdXVwY0ttcnRWS29YSTl3VVpiTHJRU1dESVdzaW5UaVNDMm5LSWVBSl94czNDZm90UVdubEZoYUpLREVsbkxMSFdnR2NJbzEzNllUVS14RTNiV0s5MVBLUFNOY21uaGNnUzVFaVZ4ODlVQ1pn0gHSAUFVX3lxTFBsY18yR1Vka2R5ZkNVa2xnZXlLdnVmbFhnaDN4M0pqam9pZXZBR19fZ2hENV95LS1WRHpMc1IzZUdCMFZCOGNydHdqUWJRZ3pvZ1FlWUJsMEVtaEFkTzlhOEpiQ3c2OEpSX3ZjQm9WOVo1M2kzc3pGanRnZ1FVLUs2SGd3ME05aHUyOEs1UmFpNXVDZWpaRDBwOWY4eUZfOUFZVkx2LU9xaXBXU0tGU1RRWW5xRXFycm1qQ1RNRnJzb3V2V05RT0llQlY5UHdlM0RDQQ?oc=5",
-      "summary": ""
-    },
-    {
       "id": "gn-13351734ecad",
       "type": "news",
       "source": "JournalStar.com",
@@ -2208,6 +2318,16 @@
       "summary": ""
     },
     {
+      "id": "gn-885e930160b8",
+      "type": "news",
+      "source": "Lincoln Journal Star",
+      "domain": "journalstar.com",
+      "date": "2026-10-30",
+      "title": "Paving opportunity: New transfer program guarantees SCC graduates admission at UNL",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHA2LU5hNUJCWjhJcFN0bmR0dGdMOWlLZVVNUTExRWNBVGV1SFJtSnpZMTNTaG5DNmJFb1ZmcVd1RFdrYnFzQmZndmFJOEw1aDFqNnZHcnhld3BKMUdhcXFjMjlpZDVwS2tWaWJHTmNvS0RWR2h3d0NtMWNfWGtQYVYxMy1GZFZMOHkyX1VVMTFFQTRoN0xuTVNhMjJ4ODI2Nm9fX3ln?oc=5",
+      "summary": ""
+    },
+    {
       "id": "gn-ac422d8b3632",
       "type": "news",
       "source": "Lincoln Journal Star",
@@ -2215,16 +2335,6 @@
       "date": "2026-10-29",
       "title": "UNL names 30-member committee, hires $280K firm to lead chancellor search",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTllwaXhjTkZ4cEZGSTk1ZUp3dXRkbE1ldUxuY18wRXYyOGdGTVZyQWR1VGdmQkY4ZHItN3dMcGVxdXN3dGpxVzFfa1U1eGczaXBKWGxWMEdsdVlBeXE2c1pZQ3N6OHZyUHJyaTBIRzFmX2EzVXkxN2RmWndyTlZUN0NpU09Cb1lvZlE4MFhjM2dqMF9SbmpnWmdtRkZPQkRZS09QbFpR?oc=5",
-      "summary": ""
-    },
-    {
-      "id": "gn-9e318830afa9",
-      "type": "news",
-      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "domain": "1011now.com",
-      "date": "2026-10-27",
-      "title": "‘Devastating’: Police department mourns death of officer in off-duty crash",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkh3MUlrRFNfcnNqLVNLdkIxWXNmbExHRngwaVB2bjhPRklBRzJjQ1pWWUt3MmJHdWttUjhPVjd2bEpDVHhBQmJFZ01GYURMSkUyWkI2RG0yTnBkSnZ3ejZqQnlVdnJtNTYwTHlfUWYtNmwybnp5VTJsQ1ctaHliU2Qxa1N2d1hUamdkRzRDcXU3YkJWZTdmcnZjaVpfNXNjTVc00gG3AUFVX3lxTE81ZEhXdEN2dmVYSjV5Q1p6UGNSUUtDTzZhbENIajhOdXZaYmJpR2Q0d2pZZHRIWFZnTDdvS3FQMXlGeHlCbmZPNF9jcU0yNE5uaU1XS2U0TWRXdzcxcXZvYzQwaHpyREdJQXBKYUVOS0tWNFBDWUxmZHdSTi1aajZxYnFnY1c5RjR6THEzNl9MbUpOckp5YWhnTUExQU50ZHhZemxaWXJrNlBWempwdTRJVWtiYlhscw?oc=5",
       "summary": ""
     },
     {

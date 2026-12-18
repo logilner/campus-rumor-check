@@ -1,7 +1,26 @@
 {
   "_note": "Best-effort output of scripts/scrape_crimelog.py from the UNL Daily Crime & Fire Log (scsapps.unl.edu). These are unreviewed. Promote notable ones into incidents.json by hand.",
-  "scrapedAt": "2026-12-18T05:27:42+00:00",
+  "scrapedAt": "2026-12-18T12:50:48+00:00",
   "rows": [
+    {
+      "case": "26003836",
+      "dates": [
+        "12/18/2026",
+        "12/18/2026"
+      ],
+      "disposition": "closed",
+      "raw": "26003836 Incident Code: ALCOHOL - DWI Reported Date: 12/18/2026 02:45 Disposition: Closed - Cleared by Arrest-Adult Occurred Date: 12/18/2026 02:45 Location: 1120 N 14th St (GOV'T PARKING LOT (UNL)) Glossary"
+    },
+    {
+      "case": "26003833",
+      "dates": [
+        "12/17/2026",
+        "12/11/2026",
+        "12/17/2026"
+      ],
+      "disposition": "open",
+      "raw": "26003833 Incident Code: LARCENY - STOLEN BIKE Reported Date: 12/17/2026 23:58 Disposition: Open Occurred Date: 12/11/2026 21:00 — 12/17/2026 23:58 Location: 433 N 19th St (GOV'T PARKING LOT (UNL)) Glossary"
+    },
     {
       "case": "26003821",
       "dates": [
@@ -9,7 +28,7 @@
         "12/17/2026"
       ],
       "disposition": "closed",
-      "raw": "26003821 Incident Code: VANDALISM - OTHER Reported Date: 12/17/2026 01:13 Disposition: Closed - Cleared by Arrest-Adult Occurred Date: 12/17/2026 00:00 Location: 880 N 17th St (UNL RESIDENCE HALL) Glossary"
+      "raw": "26003821 Incident Code: VANDALISM - OTHER Reported Date: 12/17/2026 01:13 Disposition: Closed - Cleared by Arrest-Adult Occurred Date: 12/17/2026 00:00 Location: 880 N 17th St (UNL RESIDENCE HALL) Case Number:"
     },
     {
       "case": "26003817",

@@ -1,7 +1,16 @@
 {
   "_note": "Best-effort output of scripts/scrape_crimelog.py from the UNL Daily Crime & Fire Log (scsapps.unl.edu). These are unreviewed. Promote notable ones into incidents.json by hand.",
-  "scrapedAt": "2026-12-22T14:05:49+00:00",
+  "scrapedAt": "2026-12-22T23:11:11+00:00",
   "rows": [
+    {
+      "case": "26003851",
+      "dates": [
+        "12/22/2026",
+        "12/22/2026"
+      ],
+      "disposition": "closed",
+      "raw": "26003851 Incident Code: UNL POLICY VIOLATION -OTHER Reported Date: 12/22/2026 08:43 Disposition: Closed - Non-Criminal Case Occurred Date: 12/22/2026 08:40 Location: 1248 R St (UNL SUPPORT FACILITY (office, service)) Glossary"
+    },
     {
       "case": "26003847",
       "dates": [

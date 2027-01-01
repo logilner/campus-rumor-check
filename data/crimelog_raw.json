@@ -1,7 +1,26 @@
 {
   "_note": "Best-effort output of scripts/scrape_crimelog.py from the UNL Daily Crime & Fire Log (scsapps.unl.edu). These are unreviewed. Promote notable ones into incidents.json by hand.",
-  "scrapedAt": "2027-01-01T06:58:23+00:00",
+  "scrapedAt": "2027-01-01T19:54:42+00:00",
   "rows": [
+    {
+      "case": "27000004",
+      "dates": [
+        "01/01/2027",
+        "01/01/2027"
+      ],
+      "disposition": "closed",
+      "raw": "27000004 Incident Code: ALCOHOL - DWI Reported Date: 01/01/2027 02:41 Disposition: Closed - Cleared by Arrest-Adult Occurred Date: 01/01/2027 02:41 Location: N 13TH ST & Q ST (STREET) Glossary"
+    },
+    {
+      "case": "27000002",
+      "dates": [
+        "01/01/2027",
+        "01/01/2027",
+        "01/01/2027"
+      ],
+      "disposition": "closed",
+      "raw": "27000002 Incident Code: ALCOHOL - DWI Reported Date: 01/01/2027 01:51 Disposition: Closed - Cleared by Arrest-Adult Occurred Date: 01/01/2027 01:51 — 01/01/2027 01:51 Location: N 22ND ST & VINE ST (STREET) Case Number:"
+    },
     {
       "case": "26003871",
       "dates": [
